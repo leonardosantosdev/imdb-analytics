@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-09T15:48:24+00:00",
-  "snapshotDate": "2026-11-09",
+  "generatedAt": "2026-11-16T15:23:27+00:00",
+  "snapshotDate": "2026-11-16",
   "rows": 50,
   "data": [
     {
@@ -10,14 +10,6 @@
       "lastSeasonRating": 1.0,
       "lastSeason": 2,
       "qualityDrop": 7.9
-    },
-    {
-      "seriesTconst": "tt0081857",
-      "seriesTitle": "Entertainment Tonight",
-      "season1Rating": 7.3,
-      "lastSeasonRating": 1.0,
-      "lastSeason": 46,
-      "qualityDrop": 6.3
     },
     {
       "seriesTconst": "tt3004376",
@@ -46,10 +38,10 @@
     {
       "seriesTconst": "tt0122824",
       "seriesTitle": "Linda",
-      "season1Rating": 7.267,
+      "season1Rating": 7.333,
       "lastSeasonRating": 1.5,
       "lastSeason": 4,
-      "qualityDrop": 5.767
+      "qualityDrop": 5.833
     },
     {
       "seriesTconst": "tt10467076",
@@ -58,6 +50,14 @@
       "lastSeasonRating": 1.3,
       "lastSeason": 2,
       "qualityDrop": 5.6
+    },
+    {
+      "seriesTconst": "tt1672161",
+      "seriesTitle": "Holly's World",
+      "season1Rating": 7.567,
+      "lastSeasonRating": 2.0,
+      "lastSeason": 2,
+      "qualityDrop": 5.567
     },
     {
       "seriesTconst": "tt5637842",
@@ -76,19 +76,19 @@
       "qualityDrop": 5.4
     },
     {
-      "seriesTconst": "tt0121016",
-      "seriesTitle": "Die Rudi Carrell Show",
-      "season1Rating": 9.3,
-      "lastSeasonRating": 4.0,
-      "lastSeason": 2,
-      "qualityDrop": 5.3
-    },
-    {
       "seriesTconst": "tt0063890",
       "seriesTitle": "The David Frost Show",
       "season1Rating": 6.5,
       "lastSeasonRating": 1.2,
       "lastSeason": 4,
+      "qualityDrop": 5.3
+    },
+    {
+      "seriesTconst": "tt0121016",
+      "seriesTitle": "Die Rudi Carrell Show",
+      "season1Rating": 9.3,
+      "lastSeasonRating": 4.0,
+      "lastSeason": 2,
       "qualityDrop": 5.3
     },
     {
@@ -108,19 +108,19 @@
       "qualityDrop": 5.05
     },
     {
-      "seriesTconst": "tt0815086",
-      "seriesTitle": "Walmart Soundcheck",
-      "season1Rating": 9.2,
-      "lastSeasonRating": 4.2,
-      "lastSeason": 2,
-      "qualityDrop": 5.0
-    },
-    {
       "seriesTconst": "tt5191128",
       "seriesTitle": "The Break",
       "season1Rating": 7.8,
       "lastSeasonRating": 2.8,
       "lastSeason": 3,
+      "qualityDrop": 5.0
+    },
+    {
+      "seriesTconst": "tt0815086",
+      "seriesTitle": "Walmart Soundcheck",
+      "season1Rating": 9.2,
+      "lastSeasonRating": 4.2,
+      "lastSeason": 2,
       "qualityDrop": 5.0
     },
     {
@@ -146,14 +146,6 @@
       "lastSeasonRating": 4.5,
       "lastSeason": 2,
       "qualityDrop": 4.9
-    },
-    {
-      "seriesTconst": "tt34174211",
-      "seriesTitle": "Celebrity Substitute",
-      "season1Rating": 8.883,
-      "lastSeasonRating": 4.0,
-      "lastSeason": 3,
-      "qualityDrop": 4.883
     },
     {
       "seriesTconst": "tt2214918",
@@ -204,12 +196,12 @@
       "qualityDrop": 4.514
     },
     {
-      "seriesTconst": "tt31323246",
-      "seriesTitle": "Hot Ones Versus",
-      "season1Rating": 6.76,
-      "lastSeasonRating": 2.3,
-      "lastSeason": 9,
-      "qualityDrop": 4.46
+      "seriesTconst": "tt34174211",
+      "seriesTitle": "Celebrity Substitute",
+      "season1Rating": 8.883,
+      "lastSeasonRating": 4.4,
+      "lastSeason": 3,
+      "qualityDrop": 4.483
     },
     {
       "seriesTconst": "tt0375289",
@@ -260,18 +252,18 @@
       "qualityDrop": 4.386
     },
     {
-      "seriesTconst": "tt1141678",
-      "seriesTitle": "Inspektor Rolle",
-      "season1Rating": 7.7,
-      "lastSeasonRating": 3.4,
-      "lastSeason": 2,
-      "qualityDrop": 4.3
-    },
-    {
       "seriesTconst": "tt0115367",
       "seriesTitle": "Sparks",
       "season1Rating": 8.6,
       "lastSeasonRating": 4.3,
+      "lastSeason": 2,
+      "qualityDrop": 4.3
+    },
+    {
+      "seriesTconst": "tt1141678",
+      "seriesTitle": "Inspektor Rolle",
+      "season1Rating": 7.7,
+      "lastSeasonRating": 3.4,
       "lastSeason": 2,
       "qualityDrop": 4.3
     },
@@ -316,12 +308,12 @@
       "qualityDrop": 4.172
     },
     {
-      "seriesTconst": "tt1724588",
-      "seriesTitle": "Ebert Presents: At the Movies",
-      "season1Rating": 6.3,
-      "lastSeasonRating": 2.2,
-      "lastSeason": 2,
-      "qualityDrop": 4.1
+      "seriesTconst": "tt31323246",
+      "seriesTitle": "Hot Ones Versus",
+      "season1Rating": 6.76,
+      "lastSeasonRating": 2.6,
+      "lastSeason": 9,
+      "qualityDrop": 4.16
     },
     {
       "seriesTconst": "tt0344743",
@@ -329,6 +321,14 @@
       "season1Rating": 7.0,
       "lastSeasonRating": 2.9,
       "lastSeason": 7,
+      "qualityDrop": 4.1
+    },
+    {
+      "seriesTconst": "tt1724588",
+      "seriesTitle": "Ebert Presents: At the Movies",
+      "season1Rating": 6.3,
+      "lastSeasonRating": 2.2,
+      "lastSeason": 2,
       "qualityDrop": 4.1
     },
     {
@@ -364,20 +364,12 @@
       "qualityDrop": 4.0
     },
     {
-      "seriesTconst": "tt0346211",
-      "seriesTitle": "Bir Demet Tiyatro",
-      "season1Rating": 4.957,
-      "lastSeasonRating": 1.0,
-      "lastSeason": 2,
-      "qualityDrop": 3.957
-    },
-    {
-      "seriesTconst": "tt5180504",
-      "seriesTitle": "The Witcher",
-      "season1Rating": 8.288,
-      "lastSeasonRating": 4.387,
-      "lastSeason": 4,
-      "qualityDrop": 3.901
+      "seriesTconst": "tt1400819",
+      "seriesTitle": "Horrible Histories",
+      "season1Rating": 7.908,
+      "lastSeasonRating": 4.0,
+      "lastSeason": 11,
+      "qualityDrop": 3.908
     },
     {
       "seriesTconst": "tt0486068",
@@ -388,12 +380,12 @@
       "qualityDrop": 3.9
     },
     {
-      "seriesTconst": "tt1400819",
-      "seriesTitle": "Horrible Histories",
-      "season1Rating": 7.908,
-      "lastSeasonRating": 4.033,
-      "lastSeason": 11,
-      "qualityDrop": 3.875
+      "seriesTconst": "tt5180504",
+      "seriesTitle": "The Witcher",
+      "season1Rating": 8.288,
+      "lastSeasonRating": 4.388,
+      "lastSeason": 4,
+      "qualityDrop": 3.9
     },
     {
       "seriesTconst": "tt0112097",
@@ -402,6 +394,14 @@
       "lastSeasonRating": 4.2,
       "lastSeason": 2,
       "qualityDrop": 3.85
+    },
+    {
+      "seriesTconst": "tt1095213",
+      "seriesTitle": "TMZ on TV",
+      "season1Rating": 4.8,
+      "lastSeasonRating": 1.0,
+      "lastSeason": 10,
+      "qualityDrop": 3.8
     }
   ]
 }
