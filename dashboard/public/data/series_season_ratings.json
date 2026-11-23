@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-16T15:23:27+00:00",
-  "snapshotDate": "2026-11-16",
-  "rows": 455,
+  "generatedAt": "2026-11-23T17:48:39+00:00",
+  "snapshotDate": "2026-11-23",
+  "rows": 445,
   "data": [
     {
       "seriesTconst": "tt0944947",
       "seriesTitle": "Game of Thrones",
       "seasonNumber": 1,
       "avgRating": 8.98,
-      "totalVotes": 649804.0,
+      "totalVotes": 650993.0,
       "episodeCount": 10
     },
     {
@@ -16,7 +16,7 @@
       "seriesTitle": "Game of Thrones",
       "seasonNumber": 2,
       "avgRating": 8.8,
-      "totalVotes": 536375.0,
+      "totalVotes": 537315.0,
       "episodeCount": 10
     },
     {
@@ -24,7 +24,7 @@
       "seriesTitle": "Game of Thrones",
       "seasonNumber": 3,
       "avgRating": 8.93,
-      "totalVotes": 641726.0,
+      "totalVotes": 642658.0,
       "episodeCount": 10
     },
     {
@@ -32,7 +32,7 @@
       "seriesTitle": "Game of Thrones",
       "seasonNumber": 4,
       "avgRating": 9.26,
-      "totalVotes": 703333.0,
+      "totalVotes": 704261.0,
       "episodeCount": 10
     },
     {
@@ -40,7 +40,7 @@
       "seriesTitle": "Game of Thrones",
       "seasonNumber": 5,
       "avgRating": 8.7,
-      "totalVotes": 612751.0,
+      "totalVotes": 613531.0,
       "episodeCount": 10
     },
     {
@@ -48,7 +48,7 @@
       "seriesTitle": "Game of Thrones",
       "seasonNumber": 6,
       "avgRating": 8.98,
-      "totalVotes": 1064943.0,
+      "totalVotes": 1065947.0,
       "episodeCount": 10
     },
     {
@@ -56,7 +56,7 @@
       "seriesTitle": "Game of Thrones",
       "seasonNumber": 7,
       "avgRating": 9.0,
-      "totalVotes": 576568.0,
+      "totalVotes": 577255.0,
       "episodeCount": 7
     },
     {
@@ -64,7 +64,7 @@
       "seriesTitle": "Game of Thrones",
       "seasonNumber": 8,
       "avgRating": 6.4,
-      "totalVotes": 1322108.0,
+      "totalVotes": 1323014.0,
       "episodeCount": 6
     },
     {
@@ -72,7 +72,7 @@
       "seriesTitle": "Breaking Bad",
       "seasonNumber": 1,
       "avgRating": 8.7,
-      "totalVotes": 465184.0,
+      "totalVotes": 466244.0,
       "episodeCount": 7
     },
     {
@@ -80,7 +80,7 @@
       "seriesTitle": "Breaking Bad",
       "seasonNumber": 2,
       "avgRating": 8.792,
-      "totalVotes": 717333.0,
+      "totalVotes": 719020.0,
       "episodeCount": 13
     },
     {
@@ -88,7 +88,7 @@
       "seriesTitle": "Breaking Bad",
       "seasonNumber": 3,
       "avgRating": 8.715,
-      "totalVotes": 753397.0,
+      "totalVotes": 755025.0,
       "episodeCount": 13
     },
     {
@@ -96,7 +96,7 @@
       "seriesTitle": "Breaking Bad",
       "seasonNumber": 4,
       "avgRating": 8.954,
-      "totalVotes": 848734.0,
+      "totalVotes": 850391.0,
       "episodeCount": 13
     },
     {
@@ -104,15 +104,15 @@
       "seriesTitle": "Breaking Bad",
       "seasonNumber": 5,
       "avgRating": 9.325,
-      "totalVotes": 1919823.0,
+      "totalVotes": 1922230.0,
       "episodeCount": 16
     },
     {
       "seriesTconst": "tt0388629",
       "seriesTitle": "One Piece",
       "seasonNumber": 1,
-      "avgRating": 8.124,
-      "totalVotes": 4629203.0,
+      "avgRating": 8.125,
+      "totalVotes": 4634774.0,
       "episodeCount": 1180
     },
     {
@@ -120,7 +120,7 @@
       "seriesTitle": "Attack on Titan",
       "seasonNumber": 1,
       "avgRating": 8.82,
-      "totalVotes": 960301.0,
+      "totalVotes": 964367.0,
       "episodeCount": 25
     },
     {
@@ -128,7 +128,7 @@
       "seriesTitle": "Attack on Titan",
       "seasonNumber": 2,
       "avgRating": 9.1,
-      "totalVotes": 487472.0,
+      "totalVotes": 489355.0,
       "episodeCount": 12
     },
     {
@@ -136,15 +136,15 @@
       "seriesTitle": "Attack on Titan",
       "seasonNumber": 3,
       "avgRating": 9.305,
-      "totalVotes": 1190654.0,
+      "totalVotes": 1194288.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt2560140",
       "seriesTitle": "Attack on Titan",
       "seasonNumber": 4,
-      "avgRating": 9.243,
-      "totalVotes": 1918257.0,
+      "avgRating": 9.247,
+      "totalVotes": 1923018.0,
       "episodeCount": 30
     },
     {
@@ -152,7 +152,7 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 1,
       "avgRating": 8.55,
-      "totalVotes": 158005.0,
+      "totalVotes": 158425.0,
       "episodeCount": 6
     },
     {
@@ -160,7 +160,7 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 2,
       "avgRating": 8.392,
-      "totalVotes": 261128.0,
+      "totalVotes": 261793.0,
       "episodeCount": 13
     },
     {
@@ -168,7 +168,7 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 3,
       "avgRating": 8.356,
-      "totalVotes": 283796.0,
+      "totalVotes": 284386.0,
       "episodeCount": 16
     },
     {
@@ -176,7 +176,7 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 4,
       "avgRating": 8.256,
-      "totalVotes": 301110.0,
+      "totalVotes": 301766.0,
       "episodeCount": 16
     },
     {
@@ -184,7 +184,7 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 5,
       "avgRating": 8.381,
-      "totalVotes": 300385.0,
+      "totalVotes": 300974.0,
       "episodeCount": 16
     },
     {
@@ -192,7 +192,7 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 6,
       "avgRating": 8.313,
-      "totalVotes": 319965.0,
+      "totalVotes": 320471.0,
       "episodeCount": 16
     },
     {
@@ -200,7 +200,7 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 7,
       "avgRating": 7.487,
-      "totalVotes": 286609.0,
+      "totalVotes": 287101.0,
       "episodeCount": 16
     },
     {
@@ -208,15 +208,15 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 8,
       "avgRating": 7.137,
-      "totalVotes": 211156.0,
+      "totalVotes": 211491.0,
       "episodeCount": 16
     },
     {
       "seriesTconst": "tt1520211",
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 9,
-      "avgRating": 8.0,
-      "totalVotes": 198950.0,
+      "avgRating": 7.994,
+      "totalVotes": 199336.0,
       "episodeCount": 16
     },
     {
@@ -224,7 +224,7 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 10,
       "avgRating": 7.377,
-      "totalVotes": 237440.0,
+      "totalVotes": 237908.0,
       "episodeCount": 22
     },
     {
@@ -232,15 +232,15 @@
       "seriesTitle": "The Walking Dead",
       "seasonNumber": 11,
       "avgRating": 7.725,
-      "totalVotes": 224061.0,
+      "totalVotes": 224473.0,
       "episodeCount": 24
     },
     {
       "seriesTconst": "tt4574334",
       "seriesTitle": "Stranger Things",
       "seasonNumber": 1,
-      "avgRating": 8.788,
-      "totalVotes": 410191.0,
+      "avgRating": 8.787,
+      "totalVotes": 410316.0,
       "episodeCount": 8
     },
     {
@@ -248,7 +248,7 @@
       "seriesTitle": "Stranger Things",
       "seasonNumber": 2,
       "avgRating": 8.389,
-      "totalVotes": 425089.0,
+      "totalVotes": 425141.0,
       "episodeCount": 9
     },
     {
@@ -256,7 +256,7 @@
       "seriesTitle": "Stranger Things",
       "seasonNumber": 3,
       "avgRating": 8.475,
-      "totalVotes": 367818.0,
+      "totalVotes": 367839.0,
       "episodeCount": 8
     },
     {
@@ -264,7 +264,7 @@
       "seriesTitle": "Stranger Things",
       "seasonNumber": 4,
       "avgRating": 8.689,
-      "totalVotes": 499428.0,
+      "totalVotes": 499493.0,
       "episodeCount": 9
     },
     {
@@ -272,23 +272,23 @@
       "seriesTitle": "Stranger Things",
       "seasonNumber": 5,
       "avgRating": 7.812,
-      "totalVotes": 930661.0,
+      "totalVotes": 930746.0,
       "episodeCount": 8
     },
     {
       "seriesTconst": "tt5607616",
       "seriesTitle": "Re: Zero - Starting Life in Another World",
       "seasonNumber": 1,
-      "avgRating": 8.568,
-      "totalVotes": 460887.0,
+      "avgRating": 8.564,
+      "totalVotes": 463229.0,
       "episodeCount": 25
     },
     {
       "seriesTconst": "tt5607616",
       "seriesTitle": "Re: Zero - Starting Life in Another World",
       "seasonNumber": 2,
-      "avgRating": 8.976,
-      "totalVotes": 434969.0,
+      "avgRating": 8.972,
+      "totalVotes": 437178.0,
       "episodeCount": 25
     },
     {
@@ -296,15 +296,15 @@
       "seriesTitle": "Re: Zero - Starting Life in Another World",
       "seasonNumber": 3,
       "avgRating": 9.0,
-      "totalVotes": 280594.0,
+      "totalVotes": 282010.0,
       "episodeCount": 16
     },
     {
       "seriesTconst": "tt5607616",
       "seriesTitle": "Re: Zero - Starting Life in Another World",
       "seasonNumber": 4,
-      "avgRating": 9.316,
-      "totalVotes": 900521.0,
+      "avgRating": 9.284,
+      "totalVotes": 903217.0,
       "episodeCount": 19
     },
     {
@@ -312,7 +312,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 1,
       "avgRating": 8.209,
-      "totalVotes": 219355.0,
+      "totalVotes": 219794.0,
       "episodeCount": 22
     },
     {
@@ -320,7 +320,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 2,
       "avgRating": 8.591,
-      "totalVotes": 187184.0,
+      "totalVotes": 187492.0,
       "episodeCount": 22
     },
     {
@@ -328,7 +328,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 3,
       "avgRating": 8.488,
-      "totalVotes": 129880.0,
+      "totalVotes": 130075.0,
       "episodeCount": 16
     },
     {
@@ -336,7 +336,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 4,
       "avgRating": 8.609,
-      "totalVotes": 166039.0,
+      "totalVotes": 166349.0,
       "episodeCount": 22
     },
     {
@@ -344,7 +344,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 5,
       "avgRating": 8.75,
-      "totalVotes": 162627.0,
+      "totalVotes": 162869.0,
       "episodeCount": 22
     },
     {
@@ -352,7 +352,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 6,
       "avgRating": 8.368,
-      "totalVotes": 126652.0,
+      "totalVotes": 126899.0,
       "episodeCount": 22
     },
     {
@@ -360,7 +360,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 7,
       "avgRating": 8.326,
-      "totalVotes": 116776.0,
+      "totalVotes": 116977.0,
       "episodeCount": 23
     },
     {
@@ -368,7 +368,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 8,
       "avgRating": 8.2,
-      "totalVotes": 116697.0,
+      "totalVotes": 116851.0,
       "episodeCount": 23
     },
     {
@@ -376,7 +376,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 9,
       "avgRating": 8.126,
-      "totalVotes": 112495.0,
+      "totalVotes": 112609.0,
       "episodeCount": 23
     },
     {
@@ -384,7 +384,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 10,
       "avgRating": 8.165,
-      "totalVotes": 111539.0,
+      "totalVotes": 111679.0,
       "episodeCount": 23
     },
     {
@@ -392,15 +392,15 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 11,
       "avgRating": 8.496,
-      "totalVotes": 107856.0,
+      "totalVotes": 107997.0,
       "episodeCount": 23
     },
     {
       "seriesTconst": "tt0460681",
       "seriesTitle": "Supernatural",
       "seasonNumber": 12,
-      "avgRating": 8.061,
-      "totalVotes": 86220.0,
+      "avgRating": 8.057,
+      "totalVotes": 86360.0,
       "episodeCount": 23
     },
     {
@@ -408,7 +408,7 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 13,
       "avgRating": 8.343,
-      "totalVotes": 91711.0,
+      "totalVotes": 91885.0,
       "episodeCount": 23
     },
     {
@@ -416,15 +416,15 @@
       "seriesTitle": "Supernatural",
       "seasonNumber": 14,
       "avgRating": 8.16,
-      "totalVotes": 66870.0,
+      "totalVotes": 66981.0,
       "episodeCount": 20
     },
     {
       "seriesTconst": "tt0460681",
       "seriesTitle": "Supernatural",
       "seasonNumber": 15,
-      "avgRating": 8.005,
-      "totalVotes": 116278.0,
+      "avgRating": 8.0,
+      "totalVotes": 116391.0,
       "episodeCount": 20
     },
     {
@@ -432,7 +432,7 @@
       "seriesTitle": "Better Call Saul",
       "seasonNumber": 1,
       "avgRating": 8.68,
-      "totalVotes": 312382.0,
+      "totalVotes": 313183.0,
       "episodeCount": 10
     },
     {
@@ -440,7 +440,7 @@
       "seriesTitle": "Better Call Saul",
       "seasonNumber": 2,
       "avgRating": 8.5,
-      "totalVotes": 230143.0,
+      "totalVotes": 230862.0,
       "episodeCount": 10
     },
     {
@@ -448,7 +448,7 @@
       "seriesTitle": "Better Call Saul",
       "seasonNumber": 3,
       "avgRating": 8.72,
-      "totalVotes": 243321.0,
+      "totalVotes": 244015.0,
       "episodeCount": 10
     },
     {
@@ -456,7 +456,7 @@
       "seriesTitle": "Better Call Saul",
       "seasonNumber": 4,
       "avgRating": 8.63,
-      "totalVotes": 218103.0,
+      "totalVotes": 218692.0,
       "episodeCount": 10
     },
     {
@@ -464,7 +464,7 @@
       "seriesTitle": "Better Call Saul",
       "seasonNumber": 5,
       "avgRating": 9.06,
-      "totalVotes": 274631.0,
+      "totalVotes": 275349.0,
       "episodeCount": 10
     },
     {
@@ -472,15 +472,15 @@
       "seriesTitle": "Better Call Saul",
       "seasonNumber": 6,
       "avgRating": 9.1,
-      "totalVotes": 581968.0,
+      "totalVotes": 583380.0,
       "episodeCount": 13
     },
     {
       "seriesTconst": "tt0096697",
       "seriesTitle": "The Simpsons",
       "seasonNumber": 1,
-      "avgRating": 7.669,
-      "totalVotes": 85958.0,
+      "avgRating": 7.677,
+      "totalVotes": 86108.0,
       "episodeCount": 13
     },
     {
@@ -488,7 +488,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 2,
       "avgRating": 7.977,
-      "totalVotes": 113802.0,
+      "totalVotes": 113969.0,
       "episodeCount": 22
     },
     {
@@ -496,7 +496,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 3,
       "avgRating": 8.133,
-      "totalVotes": 110871.0,
+      "totalVotes": 110980.0,
       "episodeCount": 24
     },
     {
@@ -504,7 +504,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 4,
       "avgRating": 8.25,
-      "totalVotes": 101632.0,
+      "totalVotes": 101673.0,
       "episodeCount": 22
     },
     {
@@ -512,7 +512,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 5,
       "avgRating": 8.336,
-      "totalVotes": 96218.0,
+      "totalVotes": 96306.0,
       "episodeCount": 22
     },
     {
@@ -520,7 +520,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 6,
       "avgRating": 8.344,
-      "totalVotes": 106391.0,
+      "totalVotes": 106490.0,
       "episodeCount": 25
     },
     {
@@ -528,7 +528,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 7,
       "avgRating": 8.356,
-      "totalVotes": 100021.0,
+      "totalVotes": 100070.0,
       "episodeCount": 25
     },
     {
@@ -536,7 +536,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 8,
       "avgRating": 8.212,
-      "totalVotes": 101944.0,
+      "totalVotes": 101997.0,
       "episodeCount": 25
     },
     {
@@ -544,7 +544,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 9,
       "avgRating": 7.784,
-      "totalVotes": 80927.0,
+      "totalVotes": 81008.0,
       "episodeCount": 25
     },
     {
@@ -552,7 +552,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 10,
       "avgRating": 7.548,
-      "totalVotes": 64008.0,
+      "totalVotes": 64066.0,
       "episodeCount": 23
     },
     {
@@ -560,7 +560,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 11,
       "avgRating": 7.259,
-      "totalVotes": 55235.0,
+      "totalVotes": 55287.0,
       "episodeCount": 22
     },
     {
@@ -568,7 +568,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 12,
       "avgRating": 7.281,
-      "totalVotes": 51645.0,
+      "totalVotes": 51696.0,
       "episodeCount": 21
     },
     {
@@ -576,7 +576,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 13,
       "avgRating": 7.05,
-      "totalVotes": 47799.0,
+      "totalVotes": 47830.0,
       "episodeCount": 22
     },
     {
@@ -584,7 +584,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 14,
       "avgRating": 7.023,
-      "totalVotes": 44615.0,
+      "totalVotes": 44636.0,
       "episodeCount": 22
     },
     {
@@ -592,7 +592,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 15,
       "avgRating": 6.973,
-      "totalVotes": 42948.0,
+      "totalVotes": 42942.0,
       "episodeCount": 22
     },
     {
@@ -600,7 +600,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 16,
       "avgRating": 6.933,
-      "totalVotes": 39175.0,
+      "totalVotes": 39178.0,
       "episodeCount": 21
     },
     {
@@ -608,7 +608,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 17,
       "avgRating": 6.8,
-      "totalVotes": 40592.0,
+      "totalVotes": 40571.0,
       "episodeCount": 22
     },
     {
@@ -616,7 +616,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 18,
       "avgRating": 6.864,
-      "totalVotes": 42155.0,
+      "totalVotes": 42148.0,
       "episodeCount": 22
     },
     {
@@ -624,7 +624,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 19,
       "avgRating": 6.85,
-      "totalVotes": 37483.0,
+      "totalVotes": 37478.0,
       "episodeCount": 20
     },
     {
@@ -640,7 +640,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 21,
       "avgRating": 6.757,
-      "totalVotes": 37124.0,
+      "totalVotes": 37115.0,
       "episodeCount": 23
     },
     {
@@ -648,7 +648,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 22,
       "avgRating": 6.7,
-      "totalVotes": 34134.0,
+      "totalVotes": 34153.0,
       "episodeCount": 22
     },
     {
@@ -656,7 +656,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 23,
       "avgRating": 6.714,
-      "totalVotes": 38175.0,
+      "totalVotes": 38172.0,
       "episodeCount": 22
     },
     {
@@ -664,7 +664,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 24,
       "avgRating": 6.673,
-      "totalVotes": 30974.0,
+      "totalVotes": 31013.0,
       "episodeCount": 22
     },
     {
@@ -672,7 +672,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 25,
       "avgRating": 6.7,
-      "totalVotes": 33154.0,
+      "totalVotes": 33188.0,
       "episodeCount": 22
     },
     {
@@ -680,15 +680,15 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 26,
       "avgRating": 6.555,
-      "totalVotes": 31912.0,
+      "totalVotes": 31940.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0096697",
       "seriesTitle": "The Simpsons",
       "seasonNumber": 27,
-      "avgRating": 6.632,
-      "totalVotes": 30593.0,
+      "avgRating": 6.627,
+      "totalVotes": 30598.0,
       "episodeCount": 22
     },
     {
@@ -696,7 +696,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 28,
       "avgRating": 6.432,
-      "totalVotes": 25085.0,
+      "totalVotes": 25103.0,
       "episodeCount": 22
     },
     {
@@ -704,7 +704,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 29,
       "avgRating": 6.629,
-      "totalVotes": 26076.0,
+      "totalVotes": 26098.0,
       "episodeCount": 21
     },
     {
@@ -712,7 +712,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 30,
       "avgRating": 6.243,
-      "totalVotes": 28135.0,
+      "totalVotes": 28168.0,
       "episodeCount": 23
     },
     {
@@ -720,7 +720,7 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 31,
       "avgRating": 6.482,
-      "totalVotes": 25612.0,
+      "totalVotes": 25623.0,
       "episodeCount": 22
     },
     {
@@ -728,31 +728,31 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 32,
       "avgRating": 6.455,
-      "totalVotes": 24538.0,
+      "totalVotes": 24554.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0096697",
       "seriesTitle": "The Simpsons",
       "seasonNumber": 33,
-      "avgRating": 6.595,
-      "totalVotes": 25540.0,
+      "avgRating": 6.605,
+      "totalVotes": 25591.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0096697",
       "seriesTitle": "The Simpsons",
       "seasonNumber": 34,
-      "avgRating": 6.477,
-      "totalVotes": 22841.0,
+      "avgRating": 6.482,
+      "totalVotes": 22886.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0096697",
       "seriesTitle": "The Simpsons",
       "seasonNumber": 35,
-      "avgRating": 6.567,
-      "totalVotes": 15219.0,
+      "avgRating": 6.583,
+      "totalVotes": 15258.0,
       "episodeCount": 18
     },
     {
@@ -760,31 +760,31 @@
       "seriesTitle": "The Simpsons",
       "seasonNumber": 36,
       "avgRating": 6.562,
-      "totalVotes": 16307.0,
+      "totalVotes": 16342.0,
       "episodeCount": 21
     },
     {
       "seriesTconst": "tt0096697",
       "seriesTitle": "The Simpsons",
       "seasonNumber": 37,
-      "avgRating": 6.8,
-      "totalVotes": 10619.0,
+      "avgRating": 6.789,
+      "totalVotes": 10699.0,
       "episodeCount": 18
     },
     {
       "seriesTconst": "tt0096697",
       "seriesTitle": "The Simpsons",
       "seasonNumber": 38,
-      "avgRating": 6.95,
-      "totalVotes": 2023.0,
-      "episodeCount": 6
+      "avgRating": 6.957,
+      "totalVotes": 2350.0,
+      "episodeCount": 7
     },
     {
       "seriesTconst": "tt2085059",
       "seriesTitle": "Black Mirror",
       "seasonNumber": 1,
       "avgRating": 8.033,
-      "totalVotes": 224924.0,
+      "totalVotes": 225116.0,
       "episodeCount": 3
     },
     {
@@ -792,7 +792,7 @@
       "seriesTitle": "Black Mirror",
       "seasonNumber": 2,
       "avgRating": 7.85,
-      "totalVotes": 259521.0,
+      "totalVotes": 259702.0,
       "episodeCount": 4
     },
     {
@@ -800,7 +800,7 @@
       "seriesTitle": "Black Mirror",
       "seasonNumber": 3,
       "avgRating": 8.183,
-      "totalVotes": 389071.0,
+      "totalVotes": 389301.0,
       "episodeCount": 6
     },
     {
@@ -808,7 +808,7 @@
       "seriesTitle": "Black Mirror",
       "seasonNumber": 4,
       "avgRating": 7.8,
-      "totalVotes": 354464.0,
+      "totalVotes": 354674.0,
       "episodeCount": 6
     },
     {
@@ -816,7 +816,7 @@
       "seriesTitle": "Black Mirror",
       "seasonNumber": 5,
       "avgRating": 6.8,
-      "totalVotes": 150559.0,
+      "totalVotes": 150661.0,
       "episodeCount": 3
     },
     {
@@ -824,7 +824,7 @@
       "seriesTitle": "Black Mirror",
       "seasonNumber": 6,
       "avgRating": 6.82,
-      "totalVotes": 195426.0,
+      "totalVotes": 195600.0,
       "episodeCount": 5
     },
     {
@@ -832,7 +832,7 @@
       "seriesTitle": "Black Mirror",
       "seasonNumber": 7,
       "avgRating": 7.533,
-      "totalVotes": 195380.0,
+      "totalVotes": 195643.0,
       "episodeCount": 6
     },
     {
@@ -840,7 +840,7 @@
       "seriesTitle": "Friends",
       "seasonNumber": 1,
       "avgRating": 8.121,
-      "totalVotes": 195638.0,
+      "totalVotes": 196069.0,
       "episodeCount": 24
     },
     {
@@ -848,7 +848,7 @@
       "seriesTitle": "Friends",
       "seasonNumber": 2,
       "avgRating": 8.279,
-      "totalVotes": 168618.0,
+      "totalVotes": 168890.0,
       "episodeCount": 24
     },
     {
@@ -856,15 +856,15 @@
       "seriesTitle": "Friends",
       "seasonNumber": 3,
       "avgRating": 8.236,
-      "totalVotes": 161915.0,
+      "totalVotes": 162130.0,
       "episodeCount": 25
     },
     {
       "seriesTconst": "tt0108778",
       "seriesTitle": "Friends",
       "seasonNumber": 4,
-      "avgRating": 8.317,
-      "totalVotes": 152913.0,
+      "avgRating": 8.313,
+      "totalVotes": 153123.0,
       "episodeCount": 24
     },
     {
@@ -872,7 +872,7 @@
       "seriesTitle": "Friends",
       "seasonNumber": 5,
       "avgRating": 8.467,
-      "totalVotes": 156628.0,
+      "totalVotes": 156852.0,
       "episodeCount": 24
     },
     {
@@ -880,7 +880,7 @@
       "seriesTitle": "Friends",
       "seasonNumber": 6,
       "avgRating": 8.32,
-      "totalVotes": 147186.0,
+      "totalVotes": 147429.0,
       "episodeCount": 25
     },
     {
@@ -888,7 +888,7 @@
       "seriesTitle": "Friends",
       "seasonNumber": 7,
       "avgRating": 8.238,
-      "totalVotes": 132351.0,
+      "totalVotes": 132605.0,
       "episodeCount": 24
     },
     {
@@ -896,7 +896,7 @@
       "seriesTitle": "Friends",
       "seasonNumber": 8,
       "avgRating": 8.279,
-      "totalVotes": 133601.0,
+      "totalVotes": 133807.0,
       "episodeCount": 24
     },
     {
@@ -904,7 +904,7 @@
       "seriesTitle": "Friends",
       "seasonNumber": 9,
       "avgRating": 8.104,
-      "totalVotes": 118625.0,
+      "totalVotes": 118782.0,
       "episodeCount": 23
     },
     {
@@ -912,7 +912,7 @@
       "seriesTitle": "Friends",
       "seasonNumber": 10,
       "avgRating": 8.476,
-      "totalVotes": 108537.0,
+      "totalVotes": 108669.0,
       "episodeCount": 17
     },
     {
@@ -920,7 +920,7 @@
       "seriesTitle": "The Boys",
       "seasonNumber": 1,
       "avgRating": 8.55,
-      "totalVotes": 256062.0,
+      "totalVotes": 256366.0,
       "episodeCount": 8
     },
     {
@@ -928,7 +928,7 @@
       "seriesTitle": "The Boys",
       "seasonNumber": 2,
       "avgRating": 8.538,
-      "totalVotes": 227493.0,
+      "totalVotes": 227766.0,
       "episodeCount": 8
     },
     {
@@ -936,7 +936,7 @@
       "seriesTitle": "The Boys",
       "seasonNumber": 3,
       "avgRating": 8.625,
-      "totalVotes": 262072.0,
+      "totalVotes": 262388.0,
       "episodeCount": 8
     },
     {
@@ -944,7 +944,7 @@
       "seriesTitle": "The Boys",
       "seasonNumber": 4,
       "avgRating": 7.875,
-      "totalVotes": 259142.0,
+      "totalVotes": 259420.0,
       "episodeCount": 8
     },
     {
@@ -952,7 +952,7 @@
       "seriesTitle": "The Boys",
       "seasonNumber": 5,
       "avgRating": 7.313,
-      "totalVotes": 454135.0,
+      "totalVotes": 454507.0,
       "episodeCount": 8
     },
     {
@@ -960,7 +960,7 @@
       "seriesTitle": "The Office",
       "seasonNumber": 1,
       "avgRating": 7.75,
-      "totalVotes": 71616.0,
+      "totalVotes": 71804.0,
       "episodeCount": 6
     },
     {
@@ -968,7 +968,7 @@
       "seriesTitle": "The Office",
       "seasonNumber": 2,
       "avgRating": 8.268,
-      "totalVotes": 209555.0,
+      "totalVotes": 209978.0,
       "episodeCount": 22
     },
     {
@@ -976,15 +976,15 @@
       "seriesTitle": "The Office",
       "seasonNumber": 3,
       "avgRating": 8.426,
-      "totalVotes": 197591.0,
+      "totalVotes": 197936.0,
       "episodeCount": 23
     },
     {
       "seriesTconst": "tt0386676",
       "seriesTitle": "The Office",
       "seasonNumber": 4,
-      "avgRating": 8.4,
-      "totalVotes": 118231.0,
+      "avgRating": 8.393,
+      "totalVotes": 118410.0,
       "episodeCount": 14
     },
     {
@@ -992,7 +992,7 @@
       "seriesTitle": "The Office",
       "seasonNumber": 5,
       "avgRating": 8.335,
-      "totalVotes": 200741.0,
+      "totalVotes": 201067.0,
       "episodeCount": 26
     },
     {
@@ -1000,23 +1000,23 @@
       "seriesTitle": "The Office",
       "seasonNumber": 6,
       "avgRating": 8.035,
-      "totalVotes": 177280.0,
+      "totalVotes": 177594.0,
       "episodeCount": 26
     },
     {
       "seriesTconst": "tt0386676",
       "seriesTitle": "The Office",
       "seasonNumber": 7,
-      "avgRating": 8.215,
-      "totalVotes": 182083.0,
+      "avgRating": 8.211,
+      "totalVotes": 182468.0,
       "episodeCount": 27
     },
     {
       "seriesTconst": "tt0386676",
       "seriesTitle": "The Office",
       "seasonNumber": 8,
-      "avgRating": 7.387,
-      "totalVotes": 134651.0,
+      "avgRating": 7.388,
+      "totalVotes": 134769.0,
       "episodeCount": 24
     },
     {
@@ -1024,7 +1024,7 @@
       "seriesTitle": "The Office",
       "seasonNumber": 9,
       "avgRating": 7.674,
-      "totalVotes": 156199.0,
+      "totalVotes": 156388.0,
       "episodeCount": 23
     },
     {
@@ -1032,7 +1032,7 @@
       "seriesTitle": "Rick and Morty",
       "seasonNumber": 1,
       "avgRating": 8.527,
-      "totalVotes": 240622.0,
+      "totalVotes": 241057.0,
       "episodeCount": 11
     },
     {
@@ -1040,7 +1040,7 @@
       "seriesTitle": "Rick and Morty",
       "seasonNumber": 2,
       "avgRating": 8.68,
-      "totalVotes": 207460.0,
+      "totalVotes": 207817.0,
       "episodeCount": 10
     },
     {
@@ -1048,7 +1048,7 @@
       "seriesTitle": "Rick and Morty",
       "seasonNumber": 3,
       "avgRating": 8.71,
-      "totalVotes": 235273.0,
+      "totalVotes": 235628.0,
       "episodeCount": 10
     },
     {
@@ -1056,7 +1056,7 @@
       "seriesTitle": "Rick and Morty",
       "seasonNumber": 4,
       "avgRating": 8.36,
-      "totalVotes": 177979.0,
+      "totalVotes": 178280.0,
       "episodeCount": 10
     },
     {
@@ -1064,7 +1064,7 @@
       "seriesTitle": "Rick and Morty",
       "seasonNumber": 5,
       "avgRating": 7.73,
-      "totalVotes": 161360.0,
+      "totalVotes": 161641.0,
       "episodeCount": 10
     },
     {
@@ -1072,7 +1072,7 @@
       "seriesTitle": "Rick and Morty",
       "seasonNumber": 6,
       "avgRating": 8.02,
-      "totalVotes": 115682.0,
+      "totalVotes": 115947.0,
       "episodeCount": 10
     },
     {
@@ -1080,7 +1080,7 @@
       "seriesTitle": "Rick and Morty",
       "seasonNumber": 7,
       "avgRating": 7.38,
-      "totalVotes": 127449.0,
+      "totalVotes": 127719.0,
       "episodeCount": 10
     },
     {
@@ -1088,7 +1088,7 @@
       "seriesTitle": "Rick and Morty",
       "seasonNumber": 8,
       "avgRating": 7.43,
-      "totalVotes": 85345.0,
+      "totalVotes": 85666.0,
       "episodeCount": 10
     },
     {
@@ -1096,7 +1096,7 @@
       "seriesTitle": "Rick and Morty",
       "seasonNumber": 9,
       "avgRating": 8.18,
-      "totalVotes": 82894.0,
+      "totalVotes": 83415.0,
       "episodeCount": 10
     },
     {
@@ -1104,7 +1104,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 1,
       "avgRating": 7.915,
-      "totalVotes": 136705.0,
+      "totalVotes": 136810.0,
       "episodeCount": 13
     },
     {
@@ -1112,7 +1112,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 2,
       "avgRating": 7.8,
-      "totalVotes": 140397.0,
+      "totalVotes": 140465.0,
       "episodeCount": 14
     },
     {
@@ -1120,7 +1120,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 3,
       "avgRating": 8.014,
-      "totalVotes": 149854.0,
+      "totalVotes": 149972.0,
       "episodeCount": 14
     },
     {
@@ -1128,7 +1128,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 4,
       "avgRating": 8.314,
-      "totalVotes": 136543.0,
+      "totalVotes": 136632.0,
       "episodeCount": 14
     },
     {
@@ -1136,7 +1136,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 5,
       "avgRating": 8.069,
-      "totalVotes": 120734.0,
+      "totalVotes": 120834.0,
       "episodeCount": 13
     },
     {
@@ -1144,7 +1144,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 6,
       "avgRating": 8.007,
-      "totalVotes": 115886.0,
+      "totalVotes": 115963.0,
       "episodeCount": 14
     },
     {
@@ -1152,7 +1152,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 7,
       "avgRating": 7.673,
-      "totalVotes": 117605.0,
+      "totalVotes": 117633.0,
       "episodeCount": 15
     },
     {
@@ -1160,7 +1160,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 8,
       "avgRating": 7.677,
-      "totalVotes": 103596.0,
+      "totalVotes": 103644.0,
       "episodeCount": 13
     },
     {
@@ -1168,7 +1168,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 9,
       "avgRating": 7.992,
-      "totalVotes": 98654.0,
+      "totalVotes": 98682.0,
       "episodeCount": 13
     },
     {
@@ -1176,7 +1176,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 10,
       "avgRating": 7.646,
-      "totalVotes": 77062.0,
+      "totalVotes": 77080.0,
       "episodeCount": 13
     },
     {
@@ -1184,15 +1184,15 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 11,
       "avgRating": 6.264,
-      "totalVotes": 97308.0,
+      "totalVotes": 97336.0,
       "episodeCount": 11
     },
     {
       "seriesTconst": "tt0436992",
       "seriesTitle": "Doctor Who",
       "seasonNumber": 12,
-      "avgRating": 6.08,
-      "totalVotes": 63691.0,
+      "avgRating": 6.09,
+      "totalVotes": 63715.0,
       "episodeCount": 10
     },
     {
@@ -1200,7 +1200,7 @@
       "seriesTitle": "Doctor Who",
       "seasonNumber": 13,
       "avgRating": 6.45,
-      "totalVotes": 26877.0,
+      "totalVotes": 26884.0,
       "episodeCount": 6
     },
     {
@@ -1208,23 +1208,23 @@
       "seriesTitle": "House of the Dragon",
       "seasonNumber": 1,
       "avgRating": 8.73,
-      "totalVotes": 673519.0,
+      "totalVotes": 673892.0,
       "episodeCount": 10
     },
     {
       "seriesTconst": "tt11198330",
       "seriesTitle": "House of the Dragon",
       "seasonNumber": 2,
-      "avgRating": 7.788,
-      "totalVotes": 415005.0,
+      "avgRating": 7.787,
+      "totalVotes": 415279.0,
       "episodeCount": 8
     },
     {
       "seriesTconst": "tt11198330",
       "seriesTitle": "House of the Dragon",
       "seasonNumber": 3,
-      "avgRating": 8.263,
-      "totalVotes": 288260.0,
+      "avgRating": 8.262,
+      "totalVotes": 288792.0,
       "episodeCount": 8
     },
     {
@@ -1232,7 +1232,7 @@
       "seriesTitle": "Bleach: Thousand-Year Blood War",
       "seasonNumber": 1,
       "avgRating": 9.115,
-      "totalVotes": 318878.0,
+      "totalVotes": 319508.0,
       "episodeCount": 13
     },
     {
@@ -1240,7 +1240,7 @@
       "seriesTitle": "Bleach: Thousand-Year Blood War",
       "seasonNumber": 2,
       "avgRating": 9.054,
-      "totalVotes": 277042.0,
+      "totalVotes": 277595.0,
       "episodeCount": 13
     },
     {
@@ -1248,15 +1248,15 @@
       "seriesTitle": "Bleach: Thousand-Year Blood War",
       "seasonNumber": 3,
       "avgRating": 9.271,
-      "totalVotes": 339983.0,
+      "totalVotes": 340663.0,
       "episodeCount": 14
     },
     {
       "seriesTconst": "tt14986406",
       "seriesTitle": "Bleach: Thousand-Year Blood War",
       "seasonNumber": 4,
-      "avgRating": 9.13,
-      "totalVotes": 424297.0,
+      "avgRating": 9.14,
+      "totalVotes": 425159.0,
       "episodeCount": 10
     },
     {
@@ -1264,7 +1264,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 1,
       "avgRating": 7.814,
-      "totalVotes": 74045.0,
+      "totalVotes": 74459.0,
       "episodeCount": 14
     },
     {
@@ -1272,7 +1272,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 2,
       "avgRating": 7.694,
-      "totalVotes": 75929.0,
+      "totalVotes": 76345.0,
       "episodeCount": 18
     },
     {
@@ -1280,7 +1280,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 3,
       "avgRating": 7.859,
-      "totalVotes": 68416.0,
+      "totalVotes": 68801.0,
       "episodeCount": 17
     },
     {
@@ -1288,7 +1288,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 4,
       "avgRating": 8.041,
-      "totalVotes": 65855.0,
+      "totalVotes": 66217.0,
       "episodeCount": 17
     },
     {
@@ -1296,7 +1296,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 5,
       "avgRating": 8.35,
-      "totalVotes": 69693.0,
+      "totalVotes": 70078.0,
       "episodeCount": 14
     },
     {
@@ -1304,7 +1304,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 6,
       "avgRating": 8.371,
-      "totalVotes": 72480.0,
+      "totalVotes": 72819.0,
       "episodeCount": 17
     },
     {
@@ -1312,7 +1312,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 7,
       "avgRating": 8.32,
-      "totalVotes": 63803.0,
+      "totalVotes": 64037.0,
       "episodeCount": 15
     },
     {
@@ -1320,7 +1320,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 8,
       "avgRating": 8.593,
-      "totalVotes": 66020.0,
+      "totalVotes": 66299.0,
       "episodeCount": 14
     },
     {
@@ -1328,7 +1328,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 9,
       "avgRating": 8.343,
-      "totalVotes": 60578.0,
+      "totalVotes": 60795.0,
       "episodeCount": 14
     },
     {
@@ -1336,7 +1336,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 10,
       "avgRating": 8.243,
-      "totalVotes": 66237.0,
+      "totalVotes": 66427.0,
       "episodeCount": 14
     },
     {
@@ -1344,7 +1344,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 11,
       "avgRating": 8.529,
-      "totalVotes": 65138.0,
+      "totalVotes": 65333.0,
       "episodeCount": 14
     },
     {
@@ -1352,7 +1352,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 12,
       "avgRating": 7.936,
-      "totalVotes": 53289.0,
+      "totalVotes": 53512.0,
       "episodeCount": 14
     },
     {
@@ -1360,7 +1360,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 13,
       "avgRating": 8.086,
-      "totalVotes": 54178.0,
+      "totalVotes": 54403.0,
       "episodeCount": 14
     },
     {
@@ -1368,7 +1368,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 14,
       "avgRating": 8.121,
-      "totalVotes": 50477.0,
+      "totalVotes": 50680.0,
       "episodeCount": 14
     },
     {
@@ -1376,7 +1376,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 15,
       "avgRating": 7.686,
-      "totalVotes": 47938.0,
+      "totalVotes": 48153.0,
       "episodeCount": 14
     },
     {
@@ -1384,7 +1384,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 16,
       "avgRating": 7.536,
-      "totalVotes": 45200.0,
+      "totalVotes": 45379.0,
       "episodeCount": 14
     },
     {
@@ -1392,7 +1392,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 17,
       "avgRating": 7.96,
-      "totalVotes": 35714.0,
+      "totalVotes": 35831.0,
       "episodeCount": 10
     },
     {
@@ -1400,7 +1400,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 18,
       "avgRating": 7.87,
-      "totalVotes": 35181.0,
+      "totalVotes": 35295.0,
       "episodeCount": 10
     },
     {
@@ -1408,7 +1408,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 19,
       "avgRating": 8.04,
-      "totalVotes": 34863.0,
+      "totalVotes": 34998.0,
       "episodeCount": 10
     },
     {
@@ -1416,7 +1416,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 20,
       "avgRating": 7.51,
-      "totalVotes": 27516.0,
+      "totalVotes": 27600.0,
       "episodeCount": 10
     },
     {
@@ -1424,7 +1424,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 21,
       "avgRating": 7.38,
-      "totalVotes": 29060.0,
+      "totalVotes": 29183.0,
       "episodeCount": 10
     },
     {
@@ -1432,7 +1432,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 22,
       "avgRating": 7.57,
-      "totalVotes": 28094.0,
+      "totalVotes": 28180.0,
       "episodeCount": 10
     },
     {
@@ -1440,7 +1440,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 23,
       "avgRating": 7.63,
-      "totalVotes": 29245.0,
+      "totalVotes": 29324.0,
       "episodeCount": 10
     },
     {
@@ -1448,7 +1448,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 24,
       "avgRating": 7.9,
-      "totalVotes": 10936.0,
+      "totalVotes": 10954.0,
       "episodeCount": 2
     },
     {
@@ -1456,7 +1456,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 25,
       "avgRating": 7.3,
-      "totalVotes": 16616.0,
+      "totalVotes": 16683.0,
       "episodeCount": 6
     },
     {
@@ -1464,7 +1464,7 @@
       "seriesTitle": "South Park",
       "seasonNumber": 26,
       "avgRating": 7.667,
-      "totalVotes": 19966.0,
+      "totalVotes": 20043.0,
       "episodeCount": 6
     },
     {
@@ -1472,23 +1472,23 @@
       "seriesTitle": "South Park",
       "seasonNumber": 27,
       "avgRating": 8.0,
-      "totalVotes": 32074.0,
+      "totalVotes": 32168.0,
       "episodeCount": 5
     },
     {
       "seriesTconst": "tt0121955",
       "seriesTitle": "South Park",
       "seasonNumber": 28,
-      "avgRating": 6.94,
-      "totalVotes": 13070.0,
+      "avgRating": 6.92,
+      "totalVotes": 13175.0,
       "episodeCount": 5
     },
     {
       "seriesTconst": "tt0121955",
       "seriesTitle": "South Park",
       "seasonNumber": 29,
-      "avgRating": 7.04,
-      "totalVotes": 11388.0,
+      "avgRating": 7.06,
+      "totalVotes": 12449.0,
       "episodeCount": 5
     },
     {
@@ -1496,7 +1496,7 @@
       "seriesTitle": "Dexter",
       "seasonNumber": 1,
       "avgRating": 8.733,
-      "totalVotes": 231556.0,
+      "totalVotes": 232896.0,
       "episodeCount": 12
     },
     {
@@ -1504,7 +1504,7 @@
       "seriesTitle": "Dexter",
       "seasonNumber": 2,
       "avgRating": 8.767,
-      "totalVotes": 174395.0,
+      "totalVotes": 175367.0,
       "episodeCount": 12
     },
     {
@@ -1512,7 +1512,7 @@
       "seriesTitle": "Dexter",
       "seasonNumber": 3,
       "avgRating": 8.417,
-      "totalVotes": 143437.0,
+      "totalVotes": 144283.0,
       "episodeCount": 12
     },
     {
@@ -1520,15 +1520,15 @@
       "seriesTitle": "Dexter",
       "seasonNumber": 4,
       "avgRating": 8.925,
-      "totalVotes": 200242.0,
+      "totalVotes": 201296.0,
       "episodeCount": 12
     },
     {
       "seriesTconst": "tt0773262",
       "seriesTitle": "Dexter",
       "seasonNumber": 5,
-      "avgRating": 8.525,
-      "totalVotes": 132768.0,
+      "avgRating": 8.517,
+      "totalVotes": 133565.0,
       "episodeCount": 12
     },
     {
@@ -1536,7 +1536,7 @@
       "seriesTitle": "Dexter",
       "seasonNumber": 6,
       "avgRating": 8.15,
-      "totalVotes": 130576.0,
+      "totalVotes": 131366.0,
       "episodeCount": 12
     },
     {
@@ -1544,7 +1544,7 @@
       "seriesTitle": "Dexter",
       "seasonNumber": 7,
       "avgRating": 8.683,
-      "totalVotes": 141938.0,
+      "totalVotes": 142746.0,
       "episodeCount": 12
     },
     {
@@ -1552,7 +1552,7 @@
       "seriesTitle": "Dexter",
       "seasonNumber": 8,
       "avgRating": 7.383,
-      "totalVotes": 155246.0,
+      "totalVotes": 156018.0,
       "episodeCount": 12
     },
     {
@@ -1560,7 +1560,7 @@
       "seriesTitle": "The Last of Us",
       "seasonNumber": 1,
       "avgRating": 8.667,
-      "totalVotes": 920523.0,
+      "totalVotes": 920833.0,
       "episodeCount": 9
     },
     {
@@ -1568,7 +1568,7 @@
       "seriesTitle": "The Last of Us",
       "seasonNumber": 2,
       "avgRating": 7.257,
-      "totalVotes": 272210.0,
+      "totalVotes": 272422.0,
       "episodeCount": 7
     },
     {
@@ -1576,7 +1576,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 1,
       "avgRating": 8.071,
-      "totalVotes": 104101.0,
+      "totalVotes": 104206.0,
       "episodeCount": 17
     },
     {
@@ -1584,7 +1584,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 2,
       "avgRating": 8.152,
-      "totalVotes": 122799.0,
+      "totalVotes": 122960.0,
       "episodeCount": 23
     },
     {
@@ -1592,7 +1592,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 3,
       "avgRating": 8.191,
-      "totalVotes": 114219.0,
+      "totalVotes": 114295.0,
       "episodeCount": 23
     },
     {
@@ -1600,7 +1600,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 4,
       "avgRating": 8.033,
-      "totalVotes": 110552.0,
+      "totalVotes": 110671.0,
       "episodeCount": 24
     },
     {
@@ -1608,7 +1608,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 5,
       "avgRating": 7.921,
-      "totalVotes": 106216.0,
+      "totalVotes": 106356.0,
       "episodeCount": 24
     },
     {
@@ -1616,7 +1616,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 6,
       "avgRating": 7.946,
-      "totalVotes": 103465.0,
+      "totalVotes": 103550.0,
       "episodeCount": 24
     },
     {
@@ -1624,15 +1624,15 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 7,
       "avgRating": 7.846,
-      "totalVotes": 100250.0,
+      "totalVotes": 100297.0,
       "episodeCount": 24
     },
     {
       "seriesTconst": "tt0898266",
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 8,
-      "avgRating": 7.471,
-      "totalVotes": 92644.0,
+      "avgRating": 7.467,
+      "totalVotes": 92731.0,
       "episodeCount": 24
     },
     {
@@ -1640,7 +1640,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 9,
       "avgRating": 7.571,
-      "totalVotes": 89732.0,
+      "totalVotes": 89849.0,
       "episodeCount": 24
     },
     {
@@ -1648,7 +1648,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 10,
       "avgRating": 7.4,
-      "totalVotes": 79768.0,
+      "totalVotes": 79866.0,
       "episodeCount": 24
     },
     {
@@ -1656,7 +1656,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 11,
       "avgRating": 7.337,
-      "totalVotes": 75213.0,
+      "totalVotes": 75300.0,
       "episodeCount": 24
     },
     {
@@ -1664,7 +1664,7 @@
       "seriesTitle": "The Big Bang Theory",
       "seasonNumber": 12,
       "avgRating": 7.471,
-      "totalVotes": 86062.0,
+      "totalVotes": 86170.0,
       "episodeCount": 24
     },
     {
@@ -1672,7 +1672,7 @@
       "seriesTitle": "The X-Files",
       "seasonNumber": 1,
       "avgRating": 7.617,
-      "totalVotes": 194516.0,
+      "totalVotes": 194760.0,
       "episodeCount": 24
     },
     {
@@ -1680,7 +1680,7 @@
       "seriesTitle": "The X-Files",
       "seasonNumber": 2,
       "avgRating": 7.788,
-      "totalVotes": 153062.0,
+      "totalVotes": 153301.0,
       "episodeCount": 25
     },
     {
@@ -1688,7 +1688,7 @@
       "seriesTitle": "The X-Files",
       "seasonNumber": 3,
       "avgRating": 7.95,
-      "totalVotes": 136814.0,
+      "totalVotes": 137095.0,
       "episodeCount": 24
     },
     {
@@ -1696,7 +1696,7 @@
       "seriesTitle": "The X-Files",
       "seasonNumber": 4,
       "avgRating": 7.925,
-      "totalVotes": 121898.0,
+      "totalVotes": 122107.0,
       "episodeCount": 24
     },
     {
@@ -1704,31 +1704,31 @@
       "seriesTitle": "The X-Files",
       "seasonNumber": 5,
       "avgRating": 8.035,
-      "totalVotes": 96602.0,
+      "totalVotes": 96831.0,
       "episodeCount": 20
     },
     {
       "seriesTconst": "tt0106179",
       "seriesTitle": "The X-Files",
       "seasonNumber": 6,
-      "avgRating": 8.073,
-      "totalVotes": 101498.0,
+      "avgRating": 8.077,
+      "totalVotes": 101629.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0106179",
       "seriesTitle": "The X-Files",
       "seasonNumber": 7,
-      "avgRating": 7.527,
-      "totalVotes": 88333.0,
+      "avgRating": 7.532,
+      "totalVotes": 88501.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0106179",
       "seriesTitle": "The X-Files",
       "seasonNumber": 8,
-      "avgRating": 7.695,
-      "totalVotes": 70769.0,
+      "avgRating": 7.7,
+      "totalVotes": 70876.0,
       "episodeCount": 21
     },
     {
@@ -1736,7 +1736,7 @@
       "seriesTitle": "The X-Files",
       "seasonNumber": 9,
       "avgRating": 7.37,
-      "totalVotes": 58614.0,
+      "totalVotes": 58693.0,
       "episodeCount": 20
     },
     {
@@ -1744,7 +1744,7 @@
       "seriesTitle": "The X-Files",
       "seasonNumber": 10,
       "avgRating": 7.367,
-      "totalVotes": 42149.0,
+      "totalVotes": 42178.0,
       "episodeCount": 6
     },
     {
@@ -1752,7 +1752,7 @@
       "seriesTitle": "The X-Files",
       "seasonNumber": 11,
       "avgRating": 7.42,
-      "totalVotes": 38150.0,
+      "totalVotes": 38180.0,
       "episodeCount": 10
     },
     {
@@ -1760,7 +1760,7 @@
       "seriesTitle": "Lost",
       "seasonNumber": 1,
       "avgRating": 8.536,
-      "totalVotes": 261784.0,
+      "totalVotes": 262233.0,
       "episodeCount": 25
     },
     {
@@ -1768,7 +1768,7 @@
       "seriesTitle": "Lost",
       "seasonNumber": 2,
       "avgRating": 8.446,
-      "totalVotes": 200231.0,
+      "totalVotes": 200641.0,
       "episodeCount": 24
     },
     {
@@ -1776,7 +1776,7 @@
       "seriesTitle": "Lost",
       "seasonNumber": 3,
       "avgRating": 8.487,
-      "totalVotes": 200675.0,
+      "totalVotes": 201047.0,
       "episodeCount": 23
     },
     {
@@ -1784,7 +1784,7 @@
       "seriesTitle": "Lost",
       "seasonNumber": 4,
       "avgRating": 8.579,
-      "totalVotes": 125524.0,
+      "totalVotes": 125783.0,
       "episodeCount": 14
     },
     {
@@ -1792,7 +1792,7 @@
       "seriesTitle": "Lost",
       "seasonNumber": 5,
       "avgRating": 8.535,
-      "totalVotes": 125494.0,
+      "totalVotes": 125762.0,
       "episodeCount": 17
     },
     {
@@ -1800,7 +1800,7 @@
       "seriesTitle": "Lost",
       "seasonNumber": 6,
       "avgRating": 8.317,
-      "totalVotes": 139837.0,
+      "totalVotes": 140112.0,
       "episodeCount": 18
     },
     {
@@ -1808,7 +1808,7 @@
       "seriesTitle": "How I Met Your Mother",
       "seasonNumber": 1,
       "avgRating": 8.15,
-      "totalVotes": 133138.0,
+      "totalVotes": 133326.0,
       "episodeCount": 22
     },
     {
@@ -1816,7 +1816,7 @@
       "seriesTitle": "How I Met Your Mother",
       "seasonNumber": 2,
       "avgRating": 8.318,
-      "totalVotes": 114843.0,
+      "totalVotes": 115016.0,
       "episodeCount": 22
     },
     {
@@ -1824,7 +1824,7 @@
       "seriesTitle": "How I Met Your Mother",
       "seasonNumber": 3,
       "avgRating": 8.145,
-      "totalVotes": 94657.0,
+      "totalVotes": 94776.0,
       "episodeCount": 20
     },
     {
@@ -1832,7 +1832,7 @@
       "seriesTitle": "How I Met Your Mother",
       "seasonNumber": 4,
       "avgRating": 8.117,
-      "totalVotes": 109199.0,
+      "totalVotes": 109301.0,
       "episodeCount": 24
     },
     {
@@ -1840,7 +1840,7 @@
       "seriesTitle": "How I Met Your Mother",
       "seasonNumber": 5,
       "avgRating": 8.042,
-      "totalVotes": 109615.0,
+      "totalVotes": 109709.0,
       "episodeCount": 24
     },
     {
@@ -1848,7 +1848,7 @@
       "seriesTitle": "How I Met Your Mother",
       "seasonNumber": 6,
       "avgRating": 8.042,
-      "totalVotes": 103971.0,
+      "totalVotes": 104073.0,
       "episodeCount": 24
     },
     {
@@ -1856,7 +1856,7 @@
       "seriesTitle": "How I Met Your Mother",
       "seasonNumber": 7,
       "avgRating": 8.008,
-      "totalVotes": 104503.0,
+      "totalVotes": 104683.0,
       "episodeCount": 24
     },
     {
@@ -1864,7 +1864,7 @@
       "seriesTitle": "How I Met Your Mother",
       "seasonNumber": 8,
       "avgRating": 7.796,
-      "totalVotes": 106885.0,
+      "totalVotes": 106959.0,
       "episodeCount": 24
     },
     {
@@ -1872,7 +1872,7 @@
       "seriesTitle": "How I Met Your Mother",
       "seasonNumber": 9,
       "avgRating": 7.467,
-      "totalVotes": 145123.0,
+      "totalVotes": 145197.0,
       "episodeCount": 24
     },
     {
@@ -1880,7 +1880,7 @@
       "seriesTitle": "The Sopranos",
       "seasonNumber": 1,
       "avgRating": 8.538,
-      "totalVotes": 185119.0,
+      "totalVotes": 185779.0,
       "episodeCount": 13
     },
     {
@@ -1888,7 +1888,7 @@
       "seriesTitle": "The Sopranos",
       "seasonNumber": 2,
       "avgRating": 8.554,
-      "totalVotes": 151244.0,
+      "totalVotes": 151771.0,
       "episodeCount": 13
     },
     {
@@ -1896,7 +1896,7 @@
       "seriesTitle": "The Sopranos",
       "seasonNumber": 3,
       "avgRating": 8.692,
-      "totalVotes": 152100.0,
+      "totalVotes": 152554.0,
       "episodeCount": 13
     },
     {
@@ -1904,7 +1904,7 @@
       "seriesTitle": "The Sopranos",
       "seasonNumber": 4,
       "avgRating": 8.392,
-      "totalVotes": 130341.0,
+      "totalVotes": 130801.0,
       "episodeCount": 13
     },
     {
@@ -1912,7 +1912,7 @@
       "seriesTitle": "The Sopranos",
       "seasonNumber": 5,
       "avgRating": 8.677,
-      "totalVotes": 135262.0,
+      "totalVotes": 135774.0,
       "episodeCount": 13
     },
     {
@@ -1920,7 +1920,7 @@
       "seriesTitle": "The Sopranos",
       "seasonNumber": 6,
       "avgRating": 8.714,
-      "totalVotes": 224318.0,
+      "totalVotes": 225181.0,
       "episodeCount": 21
     },
     {
@@ -1928,23 +1928,23 @@
       "seriesTitle": "Invincible",
       "seasonNumber": 1,
       "avgRating": 8.663,
-      "totalVotes": 220891.0,
+      "totalVotes": 221424.0,
       "episodeCount": 8
     },
     {
       "seriesTconst": "tt6741278",
       "seriesTitle": "Invincible",
       "seasonNumber": 2,
-      "avgRating": 8.362,
-      "totalVotes": 151267.0,
+      "avgRating": 8.363,
+      "totalVotes": 151651.0,
       "episodeCount": 8
     },
     {
       "seriesTconst": "tt6741278",
       "seriesTitle": "Invincible",
       "seasonNumber": 3,
-      "avgRating": 8.788,
-      "totalVotes": 280999.0,
+      "avgRating": 8.787,
+      "totalVotes": 281410.0,
       "episodeCount": 8
     },
     {
@@ -1952,7 +1952,7 @@
       "seriesTitle": "Invincible",
       "seasonNumber": 4,
       "avgRating": 8.688,
-      "totalVotes": 260436.0,
+      "totalVotes": 260958.0,
       "episodeCount": 8
     },
     {
@@ -1960,7 +1960,7 @@
       "seriesTitle": "Jujutsu Kaisen",
       "seasonNumber": 1,
       "avgRating": 8.342,
-      "totalVotes": 271307.0,
+      "totalVotes": 272620.0,
       "episodeCount": 24
     },
     {
@@ -1968,7 +1968,7 @@
       "seriesTitle": "Jujutsu Kaisen",
       "seasonNumber": 2,
       "avgRating": 8.987,
-      "totalVotes": 350223.0,
+      "totalVotes": 351661.0,
       "episodeCount": 23
     },
     {
@@ -1976,31 +1976,31 @@
       "seriesTitle": "Jujutsu Kaisen",
       "seasonNumber": 3,
       "avgRating": 8.85,
-      "totalVotes": 254153.0,
+      "totalVotes": 255133.0,
       "episodeCount": 12
     },
     {
       "seriesTconst": "tt13293588",
       "seriesTitle": "Mushoku Tensei: Jobless Reincarnation",
       "seasonNumber": 1,
-      "avgRating": 8.174,
-      "totalVotes": 273754.0,
+      "avgRating": 8.191,
+      "totalVotes": 274505.0,
       "episodeCount": 23
     },
     {
       "seriesTconst": "tt13293588",
       "seriesTitle": "Mushoku Tensei: Jobless Reincarnation",
       "seasonNumber": 2,
-      "avgRating": 7.756,
-      "totalVotes": 255732.0,
+      "avgRating": 7.772,
+      "totalVotes": 256475.0,
       "episodeCount": 25
     },
     {
       "seriesTconst": "tt13293588",
       "seriesTitle": "Mushoku Tensei: Jobless Reincarnation",
       "seasonNumber": 3,
-      "avgRating": 7.95,
-      "totalVotes": 322004.0,
+      "avgRating": 7.957,
+      "totalVotes": 322747.0,
       "episodeCount": 14
     },
     {
@@ -2008,7 +2008,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 1,
       "avgRating": 7.4,
-      "totalVotes": 29323.0,
+      "totalVotes": 29349.0,
       "episodeCount": 7
     },
     {
@@ -2016,7 +2016,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 2,
       "avgRating": 7.548,
-      "totalVotes": 63847.0,
+      "totalVotes": 63947.0,
       "episodeCount": 21
     },
     {
@@ -2024,7 +2024,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 3,
       "avgRating": 7.536,
-      "totalVotes": 56074.0,
+      "totalVotes": 56171.0,
       "episodeCount": 22
     },
     {
@@ -2032,7 +2032,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 4,
       "avgRating": 7.573,
-      "totalVotes": 71274.0,
+      "totalVotes": 71369.0,
       "episodeCount": 30
     },
     {
@@ -2040,7 +2040,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 5,
       "avgRating": 7.583,
-      "totalVotes": 40388.0,
+      "totalVotes": 40421.0,
       "episodeCount": 18
     },
     {
@@ -2048,7 +2048,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 6,
       "avgRating": 7.517,
-      "totalVotes": 33894.0,
+      "totalVotes": 33914.0,
       "episodeCount": 12
     },
     {
@@ -2056,7 +2056,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 7,
       "avgRating": 7.431,
-      "totalVotes": 36804.0,
+      "totalVotes": 36845.0,
       "episodeCount": 16
     },
     {
@@ -2064,7 +2064,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 8,
       "avgRating": 7.329,
-      "totalVotes": 52544.0,
+      "totalVotes": 52604.0,
       "episodeCount": 21
     },
     {
@@ -2072,7 +2072,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 9,
       "avgRating": 7.289,
-      "totalVotes": 47469.0,
+      "totalVotes": 47534.0,
       "episodeCount": 18
     },
     {
@@ -2080,7 +2080,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 10,
       "avgRating": 7.183,
-      "totalVotes": 46590.0,
+      "totalVotes": 46661.0,
       "episodeCount": 23
     },
     {
@@ -2088,7 +2088,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 11,
       "avgRating": 7.082,
-      "totalVotes": 39084.0,
+      "totalVotes": 39138.0,
       "episodeCount": 22
     },
     {
@@ -2096,7 +2096,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 12,
       "avgRating": 6.519,
-      "totalVotes": 40167.0,
+      "totalVotes": 40208.0,
       "episodeCount": 21
     },
     {
@@ -2104,7 +2104,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 13,
       "avgRating": 6.828,
-      "totalVotes": 33369.0,
+      "totalVotes": 33392.0,
       "episodeCount": 18
     },
     {
@@ -2112,7 +2112,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 14,
       "avgRating": 6.965,
-      "totalVotes": 30177.0,
+      "totalVotes": 30210.0,
       "episodeCount": 20
     },
     {
@@ -2120,7 +2120,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 15,
       "avgRating": 6.955,
-      "totalVotes": 28404.0,
+      "totalVotes": 28417.0,
       "episodeCount": 20
     },
     {
@@ -2128,7 +2128,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 16,
       "avgRating": 7.18,
-      "totalVotes": 34476.0,
+      "totalVotes": 34507.0,
       "episodeCount": 20
     },
     {
@@ -2136,7 +2136,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 17,
       "avgRating": 6.495,
-      "totalVotes": 30856.0,
+      "totalVotes": 30870.0,
       "episodeCount": 20
     },
     {
@@ -2144,15 +2144,15 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 18,
       "avgRating": 6.63,
-      "totalVotes": 25178.0,
+      "totalVotes": 25216.0,
       "episodeCount": 20
     },
     {
       "seriesTconst": "tt0182576",
       "seriesTitle": "Family Guy",
       "seasonNumber": 19,
-      "avgRating": 6.68,
-      "totalVotes": 24408.0,
+      "avgRating": 6.685,
+      "totalVotes": 24440.0,
       "episodeCount": 20
     },
     {
@@ -2160,7 +2160,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 20,
       "avgRating": 6.57,
-      "totalVotes": 21066.0,
+      "totalVotes": 21097.0,
       "episodeCount": 20
     },
     {
@@ -2168,7 +2168,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 21,
       "avgRating": 6.66,
-      "totalVotes": 20025.0,
+      "totalVotes": 20030.0,
       "episodeCount": 20
     },
     {
@@ -2176,7 +2176,7 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 22,
       "avgRating": 6.276,
-      "totalVotes": 13817.0,
+      "totalVotes": 13839.0,
       "episodeCount": 17
     },
     {
@@ -2184,23 +2184,23 @@
       "seriesTitle": "Family Guy",
       "seasonNumber": 23,
       "avgRating": 6.14,
-      "totalVotes": 13513.0,
+      "totalVotes": 13528.0,
       "episodeCount": 20
     },
     {
       "seriesTconst": "tt0182576",
       "seriesTitle": "Family Guy",
       "seasonNumber": 24,
-      "avgRating": 6.45,
-      "totalVotes": 8882.0,
+      "avgRating": 6.456,
+      "totalVotes": 8942.0,
       "episodeCount": 16
     },
     {
       "seriesTconst": "tt1710308",
       "seriesTitle": "Regular Show",
       "seasonNumber": 1,
-      "avgRating": 8.525,
-      "totalVotes": 56044.0,
+      "avgRating": 8.517,
+      "totalVotes": 56098.0,
       "episodeCount": 12
     },
     {
@@ -2208,7 +2208,7 @@
       "seriesTitle": "Regular Show",
       "seasonNumber": 2,
       "avgRating": 8.668,
-      "totalVotes": 113342.0,
+      "totalVotes": 113395.0,
       "episodeCount": 28
     },
     {
@@ -2216,7 +2216,7 @@
       "seriesTitle": "Regular Show",
       "seasonNumber": 3,
       "avgRating": 8.408,
-      "totalVotes": 138256.0,
+      "totalVotes": 138384.0,
       "episodeCount": 39
     },
     {
@@ -2224,7 +2224,7 @@
       "seriesTitle": "Regular Show",
       "seasonNumber": 4,
       "avgRating": 8.23,
-      "totalVotes": 121562.0,
+      "totalVotes": 121660.0,
       "episodeCount": 37
     },
     {
@@ -2232,7 +2232,7 @@
       "seriesTitle": "Regular Show",
       "seasonNumber": 5,
       "avgRating": 8.211,
-      "totalVotes": 114308.0,
+      "totalVotes": 114390.0,
       "episodeCount": 37
     },
     {
@@ -2240,7 +2240,7 @@
       "seriesTitle": "Regular Show",
       "seasonNumber": 6,
       "avgRating": 8.432,
-      "totalVotes": 87227.0,
+      "totalVotes": 87298.0,
       "episodeCount": 28
     },
     {
@@ -2248,15 +2248,15 @@
       "seriesTitle": "Regular Show",
       "seasonNumber": 7,
       "avgRating": 8.308,
-      "totalVotes": 107427.0,
+      "totalVotes": 107524.0,
       "episodeCount": 36
     },
     {
       "seriesTconst": "tt1710308",
       "seriesTitle": "Regular Show",
       "seasonNumber": 8,
-      "avgRating": 8.541,
-      "totalVotes": 90053.0,
+      "avgRating": 8.537,
+      "totalVotes": 90158.0,
       "episodeCount": 27
     },
     {
@@ -2264,7 +2264,7 @@
       "seriesTitle": "Seinfeld",
       "seasonNumber": 1,
       "avgRating": 7.34,
-      "totalVotes": 31587.0,
+      "totalVotes": 31627.0,
       "episodeCount": 5
     },
     {
@@ -2272,7 +2272,7 @@
       "seriesTitle": "Seinfeld",
       "seasonNumber": 2,
       "avgRating": 7.925,
-      "totalVotes": 65378.0,
+      "totalVotes": 65443.0,
       "episodeCount": 12
     },
     {
@@ -2280,7 +2280,7 @@
       "seriesTitle": "Seinfeld",
       "seasonNumber": 3,
       "avgRating": 8.155,
-      "totalVotes": 114740.0,
+      "totalVotes": 114793.0,
       "episodeCount": 22
     },
     {
@@ -2288,7 +2288,7 @@
       "seriesTitle": "Seinfeld",
       "seasonNumber": 4,
       "avgRating": 8.4,
-      "totalVotes": 116005.0,
+      "totalVotes": 116079.0,
       "episodeCount": 23
     },
     {
@@ -2296,7 +2296,7 @@
       "seriesTitle": "Seinfeld",
       "seasonNumber": 5,
       "avgRating": 8.4,
-      "totalVotes": 102025.0,
+      "totalVotes": 102094.0,
       "episodeCount": 21
     },
     {
@@ -2304,7 +2304,7 @@
       "seriesTitle": "Seinfeld",
       "seasonNumber": 6,
       "avgRating": 8.165,
-      "totalVotes": 97702.0,
+      "totalVotes": 97789.0,
       "episodeCount": 23
     },
     {
@@ -2312,7 +2312,7 @@
       "seriesTitle": "Seinfeld",
       "seasonNumber": 7,
       "avgRating": 8.405,
-      "totalVotes": 95679.0,
+      "totalVotes": 95750.0,
       "episodeCount": 22
     },
     {
@@ -2320,7 +2320,7 @@
       "seriesTitle": "Seinfeld",
       "seasonNumber": 8,
       "avgRating": 8.405,
-      "totalVotes": 92907.0,
+      "totalVotes": 92979.0,
       "episodeCount": 22
     },
     {
@@ -2328,7 +2328,7 @@
       "seriesTitle": "Seinfeld",
       "seasonNumber": 9,
       "avgRating": 8.214,
-      "totalVotes": 92579.0,
+      "totalVotes": 92657.0,
       "episodeCount": 22
     },
     {
@@ -2336,7 +2336,7 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 1,
       "avgRating": 7.723,
-      "totalVotes": 74619.0,
+      "totalVotes": 74712.0,
       "episodeCount": 22
     },
     {
@@ -2344,7 +2344,7 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 2,
       "avgRating": 7.983,
-      "totalVotes": 68662.0,
+      "totalVotes": 68766.0,
       "episodeCount": 23
     },
     {
@@ -2352,7 +2352,7 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 3,
       "avgRating": 7.875,
-      "totalVotes": 56371.0,
+      "totalVotes": 56401.0,
       "episodeCount": 20
     },
     {
@@ -2360,15 +2360,15 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 4,
       "avgRating": 7.977,
-      "totalVotes": 72264.0,
+      "totalVotes": 72291.0,
       "episodeCount": 26
     },
     {
       "seriesTconst": "tt0452046",
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 5,
-      "avgRating": 7.722,
-      "totalVotes": 61652.0,
+      "avgRating": 7.717,
+      "totalVotes": 61688.0,
       "episodeCount": 23
     },
     {
@@ -2376,7 +2376,7 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 6,
       "avgRating": 7.638,
-      "totalVotes": 58657.0,
+      "totalVotes": 58704.0,
       "episodeCount": 24
     },
     {
@@ -2384,23 +2384,23 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 7,
       "avgRating": 7.708,
-      "totalVotes": 56481.0,
+      "totalVotes": 56559.0,
       "episodeCount": 24
     },
     {
       "seriesTconst": "tt0452046",
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 8,
-      "avgRating": 7.621,
-      "totalVotes": 55810.0,
+      "avgRating": 7.617,
+      "totalVotes": 55899.0,
       "episodeCount": 24
     },
     {
       "seriesTconst": "tt0452046",
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 9,
-      "avgRating": 7.696,
-      "totalVotes": 53090.0,
+      "avgRating": 7.692,
+      "totalVotes": 53167.0,
       "episodeCount": 24
     },
     {
@@ -2408,7 +2408,7 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 10,
       "avgRating": 7.5,
-      "totalVotes": 53049.0,
+      "totalVotes": 53096.0,
       "episodeCount": 23
     },
     {
@@ -2416,31 +2416,31 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 11,
       "avgRating": 7.5,
-      "totalVotes": 48295.0,
+      "totalVotes": 48369.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0452046",
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 12,
-      "avgRating": 7.409,
-      "totalVotes": 46728.0,
+      "avgRating": 7.405,
+      "totalVotes": 46774.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0452046",
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 13,
-      "avgRating": 7.473,
-      "totalVotes": 35268.0,
+      "avgRating": 7.468,
+      "totalVotes": 35346.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0452046",
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 14,
-      "avgRating": 7.553,
-      "totalVotes": 17843.0,
+      "avgRating": 7.547,
+      "totalVotes": 17882.0,
       "episodeCount": 15
     },
     {
@@ -2448,15 +2448,15 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 15,
       "avgRating": 7.68,
-      "totalVotes": 10296.0,
+      "totalVotes": 10319.0,
       "episodeCount": 10
     },
     {
       "seriesTconst": "tt0452046",
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 16,
-      "avgRating": 7.93,
-      "totalVotes": 8868.0,
+      "avgRating": 7.91,
+      "totalVotes": 8895.0,
       "episodeCount": 10
     },
     {
@@ -2464,7 +2464,7 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 17,
       "avgRating": 7.61,
-      "totalVotes": 6002.0,
+      "totalVotes": 6025.0,
       "episodeCount": 10
     },
     {
@@ -2472,7 +2472,7 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 18,
       "avgRating": 7.32,
-      "totalVotes": 5321.0,
+      "totalVotes": 5336.0,
       "episodeCount": 10
     },
     {
@@ -2480,7 +2480,7 @@
       "seriesTitle": "Criminal Minds",
       "seasonNumber": 19,
       "avgRating": 7.74,
-      "totalVotes": 3126.0,
+      "totalVotes": 3147.0,
       "episodeCount": 10
     },
     {
@@ -2488,7 +2488,7 @@
       "seriesTitle": "House",
       "seasonNumber": 1,
       "avgRating": 8.3,
-      "totalVotes": 129893.0,
+      "totalVotes": 130176.0,
       "episodeCount": 22
     },
     {
@@ -2496,15 +2496,15 @@
       "seriesTitle": "House",
       "seasonNumber": 2,
       "avgRating": 8.375,
-      "totalVotes": 116989.0,
+      "totalVotes": 117348.0,
       "episodeCount": 24
     },
     {
       "seriesTconst": "tt0412142",
       "seriesTitle": "House",
       "seasonNumber": 3,
-      "avgRating": 8.404,
-      "totalVotes": 106972.0,
+      "avgRating": 8.396,
+      "totalVotes": 107277.0,
       "episodeCount": 24
     },
     {
@@ -2512,7 +2512,7 @@
       "seriesTitle": "House",
       "seasonNumber": 4,
       "avgRating": 8.55,
-      "totalVotes": 88906.0,
+      "totalVotes": 89087.0,
       "episodeCount": 16
     },
     {
@@ -2520,7 +2520,7 @@
       "seriesTitle": "House",
       "seasonNumber": 5,
       "avgRating": 8.417,
-      "totalVotes": 100577.0,
+      "totalVotes": 100815.0,
       "episodeCount": 24
     },
     {
@@ -2528,7 +2528,7 @@
       "seriesTitle": "House",
       "seasonNumber": 6,
       "avgRating": 8.4,
-      "totalVotes": 90648.0,
+      "totalVotes": 90836.0,
       "episodeCount": 21
     },
     {
@@ -2536,7 +2536,7 @@
       "seriesTitle": "House",
       "seasonNumber": 7,
       "avgRating": 8.204,
-      "totalVotes": 78679.0,
+      "totalVotes": 78809.0,
       "episodeCount": 23
     },
     {
@@ -2544,7 +2544,7 @@
       "seriesTitle": "House",
       "seasonNumber": 8,
       "avgRating": 8.157,
-      "totalVotes": 77012.0,
+      "totalVotes": 77170.0,
       "episodeCount": 23
     },
     {
@@ -2552,7 +2552,7 @@
       "seriesTitle": "My Hero Academia",
       "seasonNumber": 1,
       "avgRating": 8.077,
-      "totalVotes": 56487.0,
+      "totalVotes": 56707.0,
       "episodeCount": 13
     },
     {
@@ -2560,7 +2560,7 @@
       "seriesTitle": "My Hero Academia",
       "seasonNumber": 2,
       "avgRating": 7.923,
-      "totalVotes": 91520.0,
+      "totalVotes": 91859.0,
       "episodeCount": 26
     },
     {
@@ -2568,15 +2568,15 @@
       "seriesTitle": "My Hero Academia",
       "seasonNumber": 3,
       "avgRating": 8.0,
-      "totalVotes": 98842.0,
+      "totalVotes": 99262.0,
       "episodeCount": 25
     },
     {
       "seriesTconst": "tt5626028",
       "seriesTitle": "My Hero Academia",
       "seasonNumber": 4,
-      "avgRating": 7.964,
-      "totalVotes": 95202.0,
+      "avgRating": 7.96,
+      "totalVotes": 95646.0,
       "episodeCount": 25
     },
     {
@@ -2584,7 +2584,7 @@
       "seriesTitle": "My Hero Academia",
       "seasonNumber": 5,
       "avgRating": 7.712,
-      "totalVotes": 73489.0,
+      "totalVotes": 73853.0,
       "episodeCount": 25
     },
     {
@@ -2592,7 +2592,7 @@
       "seriesTitle": "My Hero Academia",
       "seasonNumber": 6,
       "avgRating": 8.736,
-      "totalVotes": 90943.0,
+      "totalVotes": 91428.0,
       "episodeCount": 25
     },
     {
@@ -2600,7 +2600,7 @@
       "seriesTitle": "My Hero Academia",
       "seasonNumber": 7,
       "avgRating": 8.724,
-      "totalVotes": 87658.0,
+      "totalVotes": 88118.0,
       "episodeCount": 21
     },
     {
@@ -2608,7 +2608,7 @@
       "seriesTitle": "My Hero Academia",
       "seasonNumber": 8,
       "avgRating": 9.408,
-      "totalVotes": 183449.0,
+      "totalVotes": 184113.0,
       "episodeCount": 12
     },
     {
@@ -2616,7 +2616,7 @@
       "seriesTitle": "Star Trek: The Next Generation",
       "seasonNumber": 1,
       "avgRating": 6.748,
-      "totalVotes": 120162.0,
+      "totalVotes": 120459.0,
       "episodeCount": 25
     },
     {
@@ -2624,7 +2624,7 @@
       "seriesTitle": "Star Trek: The Next Generation",
       "seasonNumber": 2,
       "avgRating": 6.882,
-      "totalVotes": 99300.0,
+      "totalVotes": 99525.0,
       "episodeCount": 22
     },
     {
@@ -2632,7 +2632,7 @@
       "seriesTitle": "Star Trek: The Next Generation",
       "seasonNumber": 3,
       "avgRating": 7.538,
-      "totalVotes": 117370.0,
+      "totalVotes": 117590.0,
       "episodeCount": 26
     },
     {
@@ -2640,7 +2640,7 @@
       "seriesTitle": "Star Trek: The Next Generation",
       "seasonNumber": 4,
       "avgRating": 7.531,
-      "totalVotes": 109428.0,
+      "totalVotes": 109590.0,
       "episodeCount": 26
     },
     {
@@ -2648,7 +2648,7 @@
       "seriesTitle": "Star Trek: The Next Generation",
       "seasonNumber": 5,
       "avgRating": 7.6,
-      "totalVotes": 111076.0,
+      "totalVotes": 111286.0,
       "episodeCount": 26
     },
     {
@@ -2656,7 +2656,7 @@
       "seriesTitle": "Star Trek: The Next Generation",
       "seasonNumber": 6,
       "avgRating": 7.673,
-      "totalVotes": 100161.0,
+      "totalVotes": 100278.0,
       "episodeCount": 26
     },
     {
@@ -2664,7 +2664,7 @@
       "seriesTitle": "Star Trek: The Next Generation",
       "seasonNumber": 7,
       "avgRating": 7.168,
-      "totalVotes": 94572.0,
+      "totalVotes": 94662.0,
       "episodeCount": 25
     },
     {
@@ -2672,7 +2672,7 @@
       "seriesTitle": "Star Wars: The Clone Wars",
       "seasonNumber": 1,
       "avgRating": 7.323,
-      "totalVotes": 129507.0,
+      "totalVotes": 129698.0,
       "episodeCount": 22
     },
     {
@@ -2680,7 +2680,7 @@
       "seriesTitle": "Star Wars: The Clone Wars",
       "seasonNumber": 2,
       "avgRating": 7.664,
-      "totalVotes": 106548.0,
+      "totalVotes": 106714.0,
       "episodeCount": 22
     },
     {
@@ -2688,7 +2688,7 @@
       "seriesTitle": "Star Wars: The Clone Wars",
       "seasonNumber": 3,
       "avgRating": 7.786,
-      "totalVotes": 106292.0,
+      "totalVotes": 106411.0,
       "episodeCount": 22
     },
     {
@@ -2696,7 +2696,7 @@
       "seriesTitle": "Star Wars: The Clone Wars",
       "seasonNumber": 4,
       "avgRating": 7.927,
-      "totalVotes": 101790.0,
+      "totalVotes": 101937.0,
       "episodeCount": 22
     },
     {
@@ -2704,7 +2704,7 @@
       "seriesTitle": "Star Wars: The Clone Wars",
       "seasonNumber": 5,
       "avgRating": 7.97,
-      "totalVotes": 100230.0,
+      "totalVotes": 100370.0,
       "episodeCount": 20
     },
     {
@@ -2712,15 +2712,15 @@
       "seriesTitle": "Star Wars: The Clone Wars",
       "seasonNumber": 6,
       "avgRating": 7.977,
-      "totalVotes": 58199.0,
+      "totalVotes": 58307.0,
       "episodeCount": 13
     },
     {
       "seriesTconst": "tt0458290",
       "seriesTitle": "Star Wars: The Clone Wars",
       "seasonNumber": 7,
-      "avgRating": 8.1,
-      "totalVotes": 133372.0,
+      "avgRating": 8.092,
+      "totalVotes": 133534.0,
       "episodeCount": 12
     },
     {
@@ -2728,7 +2728,7 @@
       "seriesTitle": "The Flash",
       "seasonNumber": 1,
       "avgRating": 8.557,
-      "totalVotes": 190094.0,
+      "totalVotes": 190294.0,
       "episodeCount": 23
     },
     {
@@ -2736,7 +2736,7 @@
       "seriesTitle": "The Flash",
       "seasonNumber": 2,
       "avgRating": 8.452,
-      "totalVotes": 135926.0,
+      "totalVotes": 136069.0,
       "episodeCount": 23
     },
     {
@@ -2744,7 +2744,7 @@
       "seriesTitle": "The Flash",
       "seasonNumber": 3,
       "avgRating": 8.065,
-      "totalVotes": 109098.0,
+      "totalVotes": 109203.0,
       "episodeCount": 23
     },
     {
@@ -2752,7 +2752,7 @@
       "seriesTitle": "The Flash",
       "seasonNumber": 4,
       "avgRating": 7.483,
-      "totalVotes": 86952.0,
+      "totalVotes": 87009.0,
       "episodeCount": 23
     },
     {
@@ -2760,7 +2760,7 @@
       "seriesTitle": "The Flash",
       "seasonNumber": 5,
       "avgRating": 7.773,
-      "totalVotes": 65486.0,
+      "totalVotes": 65546.0,
       "episodeCount": 22
     },
     {
@@ -2768,7 +2768,7 @@
       "seriesTitle": "The Flash",
       "seasonNumber": 6,
       "avgRating": 7.284,
-      "totalVotes": 46418.0,
+      "totalVotes": 46468.0,
       "episodeCount": 19
     },
     {
@@ -2776,7 +2776,7 @@
       "seriesTitle": "The Flash",
       "seasonNumber": 7,
       "avgRating": 6.517,
-      "totalVotes": 38110.0,
+      "totalVotes": 38133.0,
       "episodeCount": 18
     },
     {
@@ -2784,7 +2784,7 @@
       "seriesTitle": "The Flash",
       "seasonNumber": 8,
       "avgRating": 6.83,
-      "totalVotes": 31753.0,
+      "totalVotes": 31773.0,
       "episodeCount": 20
     },
     {
@@ -2792,15 +2792,15 @@
       "seriesTitle": "The Flash",
       "seasonNumber": 9,
       "avgRating": 6.015,
-      "totalVotes": 25333.0,
+      "totalVotes": 25393.0,
       "episodeCount": 13
     },
     {
       "seriesTconst": "tt0472954",
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 1,
-      "avgRating": 8.071,
-      "totalVotes": 39537.0,
+      "avgRating": 8.057,
+      "totalVotes": 39589.0,
       "episodeCount": 7
     },
     {
@@ -2808,7 +2808,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 2,
       "avgRating": 8.45,
-      "totalVotes": 51240.0,
+      "totalVotes": 51324.0,
       "episodeCount": 10
     },
     {
@@ -2816,7 +2816,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 3,
       "avgRating": 8.48,
-      "totalVotes": 67876.0,
+      "totalVotes": 68008.0,
       "episodeCount": 15
     },
     {
@@ -2824,7 +2824,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 4,
       "avgRating": 8.562,
-      "totalVotes": 62399.0,
+      "totalVotes": 62509.0,
       "episodeCount": 13
     },
     {
@@ -2832,7 +2832,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 5,
       "avgRating": 8.575,
-      "totalVotes": 49342.0,
+      "totalVotes": 49410.0,
       "episodeCount": 12
     },
     {
@@ -2840,7 +2840,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 6,
       "avgRating": 8.354,
-      "totalVotes": 50077.0,
+      "totalVotes": 50172.0,
       "episodeCount": 13
     },
     {
@@ -2848,7 +2848,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 7,
       "avgRating": 8.377,
-      "totalVotes": 51325.0,
+      "totalVotes": 51417.0,
       "episodeCount": 13
     },
     {
@@ -2856,7 +2856,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 8,
       "avgRating": 8.49,
-      "totalVotes": 37468.0,
+      "totalVotes": 37543.0,
       "episodeCount": 10
     },
     {
@@ -2864,7 +2864,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 9,
       "avgRating": 8.58,
-      "totalVotes": 38683.0,
+      "totalVotes": 38745.0,
       "episodeCount": 10
     },
     {
@@ -2872,7 +2872,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 10,
       "avgRating": 8.42,
-      "totalVotes": 46023.0,
+      "totalVotes": 46072.0,
       "episodeCount": 10
     },
     {
@@ -2880,7 +2880,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 11,
       "avgRating": 8.44,
-      "totalVotes": 39541.0,
+      "totalVotes": 39597.0,
       "episodeCount": 10
     },
     {
@@ -2888,7 +2888,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 12,
       "avgRating": 8.51,
-      "totalVotes": 43352.0,
+      "totalVotes": 43400.0,
       "episodeCount": 10
     },
     {
@@ -2896,7 +2896,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 13,
       "avgRating": 7.84,
-      "totalVotes": 42521.0,
+      "totalVotes": 42572.0,
       "episodeCount": 10
     },
     {
@@ -2904,7 +2904,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 14,
       "avgRating": 8.0,
-      "totalVotes": 29713.0,
+      "totalVotes": 29752.0,
       "episodeCount": 10
     },
     {
@@ -2912,7 +2912,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 15,
       "avgRating": 8.05,
-      "totalVotes": 22929.0,
+      "totalVotes": 22965.0,
       "episodeCount": 8
     },
     {
@@ -2920,7 +2920,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 16,
       "avgRating": 8.2,
-      "totalVotes": 23192.0,
+      "totalVotes": 23246.0,
       "episodeCount": 8
     },
     {
@@ -2928,7 +2928,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 17,
       "avgRating": 8.113,
-      "totalVotes": 20179.0,
+      "totalVotes": 20246.0,
       "episodeCount": 8
     },
     {
@@ -2936,7 +2936,7 @@
       "seriesTitle": "It's Always Sunny in Philadelphia",
       "seasonNumber": 18,
       "avgRating": 7.87,
-      "totalVotes": 12753.0,
+      "totalVotes": 13055.0,
       "episodeCount": 10
     },
     {
@@ -2944,7 +2944,7 @@
       "seriesTitle": "Arrow",
       "seasonNumber": 1,
       "avgRating": 8.235,
-      "totalVotes": 137107.0,
+      "totalVotes": 137172.0,
       "episodeCount": 23
     },
     {
@@ -2952,7 +2952,7 @@
       "seriesTitle": "Arrow",
       "seasonNumber": 2,
       "avgRating": 8.652,
-      "totalVotes": 129900.0,
+      "totalVotes": 129914.0,
       "episodeCount": 23
     },
     {
@@ -2960,15 +2960,15 @@
       "seriesTitle": "Arrow",
       "seasonNumber": 3,
       "avgRating": 8.404,
-      "totalVotes": 122624.0,
+      "totalVotes": 122643.0,
       "episodeCount": 23
     },
     {
       "seriesTconst": "tt2193021",
       "seriesTitle": "Arrow",
       "seasonNumber": 4,
-      "avgRating": 7.587,
-      "totalVotes": 97945.0,
+      "avgRating": 7.583,
+      "totalVotes": 97979.0,
       "episodeCount": 23
     },
     {
@@ -2976,7 +2976,7 @@
       "seriesTitle": "Arrow",
       "seasonNumber": 5,
       "avgRating": 8.23,
-      "totalVotes": 86565.0,
+      "totalVotes": 86590.0,
       "episodeCount": 23
     },
     {
@@ -2984,7 +2984,7 @@
       "seriesTitle": "Arrow",
       "seasonNumber": 6,
       "avgRating": 7.887,
-      "totalVotes": 62700.0,
+      "totalVotes": 62696.0,
       "episodeCount": 23
     },
     {
@@ -2992,7 +2992,7 @@
       "seriesTitle": "Arrow",
       "seasonNumber": 7,
       "avgRating": 8.005,
-      "totalVotes": 55877.0,
+      "totalVotes": 55896.0,
       "episodeCount": 22
     },
     {
@@ -3000,7 +3000,7 @@
       "seriesTitle": "Arrow",
       "seasonNumber": 8,
       "avgRating": 8.42,
-      "totalVotes": 29002.0,
+      "totalVotes": 29021.0,
       "episodeCount": 10
     },
     {
@@ -3008,7 +3008,7 @@
       "seriesTitle": "Love, Death & Robots",
       "seasonNumber": 1,
       "avgRating": 7.311,
-      "totalVotes": 389577.0,
+      "totalVotes": 389882.0,
       "episodeCount": 18
     },
     {
@@ -3016,7 +3016,7 @@
       "seriesTitle": "Love, Death & Robots",
       "seasonNumber": 2,
       "avgRating": 7.013,
-      "totalVotes": 113351.0,
+      "totalVotes": 113438.0,
       "episodeCount": 8
     },
     {
@@ -3024,15 +3024,15 @@
       "seriesTitle": "Love, Death & Robots",
       "seasonNumber": 3,
       "avgRating": 7.367,
-      "totalVotes": 132710.0,
+      "totalVotes": 132852.0,
       "episodeCount": 9
     },
     {
       "seriesTconst": "tt9561862",
       "seriesTitle": "Love, Death & Robots",
       "seasonNumber": 4,
-      "avgRating": 6.07,
-      "totalVotes": 78824.0,
+      "avgRating": 6.08,
+      "totalVotes": 78912.0,
       "episodeCount": 10
     },
     {
@@ -3040,7 +3040,7 @@
       "seriesTitle": "Arcane",
       "seasonNumber": 1,
       "avgRating": 9.089,
-      "totalVotes": 354114.0,
+      "totalVotes": 354648.0,
       "episodeCount": 9
     },
     {
@@ -3048,7 +3048,7 @@
       "seriesTitle": "Arcane",
       "seasonNumber": 2,
       "avgRating": 9.267,
-      "totalVotes": 357821.0,
+      "totalVotes": 358281.0,
       "episodeCount": 9
     },
     {
@@ -3056,7 +3056,7 @@
       "seriesTitle": "Modern Family",
       "seasonNumber": 1,
       "avgRating": 8.029,
-      "totalVotes": 103076.0,
+      "totalVotes": 103299.0,
       "episodeCount": 24
     },
     {
@@ -3064,15 +3064,15 @@
       "seriesTitle": "Modern Family",
       "seasonNumber": 2,
       "avgRating": 7.987,
-      "totalVotes": 83511.0,
+      "totalVotes": 83670.0,
       "episodeCount": 24
     },
     {
       "seriesTconst": "tt1442437",
       "seriesTitle": "Modern Family",
       "seasonNumber": 3,
-      "avgRating": 7.867,
-      "totalVotes": 75259.0,
+      "avgRating": 7.871,
+      "totalVotes": 75348.0,
       "episodeCount": 24
     },
     {
@@ -3080,7 +3080,7 @@
       "seriesTitle": "Modern Family",
       "seasonNumber": 4,
       "avgRating": 7.95,
-      "totalVotes": 73225.0,
+      "totalVotes": 73336.0,
       "episodeCount": 24
     },
     {
@@ -3088,7 +3088,7 @@
       "seriesTitle": "Modern Family",
       "seasonNumber": 5,
       "avgRating": 7.921,
-      "totalVotes": 70544.0,
+      "totalVotes": 70638.0,
       "episodeCount": 24
     },
     {
@@ -3096,7 +3096,7 @@
       "seriesTitle": "Modern Family",
       "seasonNumber": 6,
       "avgRating": 7.925,
-      "totalVotes": 72090.0,
+      "totalVotes": 72175.0,
       "episodeCount": 24
     },
     {
@@ -3104,15 +3104,15 @@
       "seriesTitle": "Modern Family",
       "seasonNumber": 7,
       "avgRating": 7.809,
-      "totalVotes": 54901.0,
+      "totalVotes": 55029.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt1442437",
       "seriesTitle": "Modern Family",
       "seasonNumber": 8,
-      "avgRating": 7.445,
-      "totalVotes": 48896.0,
+      "avgRating": 7.45,
+      "totalVotes": 49028.0,
       "episodeCount": 22
     },
     {
@@ -3120,15 +3120,15 @@
       "seriesTitle": "Modern Family",
       "seasonNumber": 9,
       "avgRating": 7.35,
-      "totalVotes": 44244.0,
+      "totalVotes": 44340.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt1442437",
       "seriesTitle": "Modern Family",
       "seasonNumber": 10,
-      "avgRating": 7.327,
-      "totalVotes": 41944.0,
+      "avgRating": 7.332,
+      "totalVotes": 42005.0,
       "episodeCount": 22
     },
     {
@@ -3136,7 +3136,7 @@
       "seriesTitle": "Modern Family",
       "seasonNumber": 11,
       "avgRating": 7.467,
-      "totalVotes": 36182.0,
+      "totalVotes": 36225.0,
       "episodeCount": 18
     },
     {
@@ -3144,7 +3144,7 @@
       "seriesTitle": "A Knight of the Seven Kingdoms",
       "seasonNumber": 1,
       "avgRating": 8.867,
-      "totalVotes": 696921.0,
+      "totalVotes": 697174.0,
       "episodeCount": 6
     },
     {
@@ -3152,7 +3152,7 @@
       "seriesTitle": "The Mandalorian",
       "seasonNumber": 1,
       "avgRating": 8.475,
-      "totalVotes": 258629.0,
+      "totalVotes": 258748.0,
       "episodeCount": 8
     },
     {
@@ -3160,7 +3160,7 @@
       "seriesTitle": "The Mandalorian",
       "seasonNumber": 2,
       "avgRating": 8.838,
-      "totalVotes": 273791.0,
+      "totalVotes": 273849.0,
       "episodeCount": 8
     },
     {
@@ -3168,7 +3168,7 @@
       "seriesTitle": "The Mandalorian",
       "seasonNumber": 3,
       "avgRating": 7.725,
-      "totalVotes": 163748.0,
+      "totalVotes": 163808.0,
       "episodeCount": 8
     },
     {
@@ -3176,7 +3176,7 @@
       "seriesTitle": "Mr. Robot",
       "seasonNumber": 1,
       "avgRating": 8.66,
-      "totalVotes": 178329.0,
+      "totalVotes": 178759.0,
       "episodeCount": 10
     },
     {
@@ -3184,7 +3184,7 @@
       "seriesTitle": "Mr. Robot",
       "seasonNumber": 2,
       "avgRating": 8.592,
-      "totalVotes": 132135.0,
+      "totalVotes": 132454.0,
       "episodeCount": 12
     },
     {
@@ -3192,7 +3192,7 @@
       "seriesTitle": "Mr. Robot",
       "seasonNumber": 3,
       "avgRating": 9.05,
-      "totalVotes": 126671.0,
+      "totalVotes": 126960.0,
       "episodeCount": 10
     },
     {
@@ -3200,7 +3200,7 @@
       "seriesTitle": "Mr. Robot",
       "seasonNumber": 4,
       "avgRating": 9.231,
-      "totalVotes": 246573.0,
+      "totalVotes": 247115.0,
       "episodeCount": 13
     },
     {
@@ -3208,7 +3208,7 @@
       "seriesTitle": "BoJack Horseman",
       "seasonNumber": 1,
       "avgRating": 7.825,
-      "totalVotes": 102315.0,
+      "totalVotes": 102626.0,
       "episodeCount": 12
     },
     {
@@ -3216,7 +3216,7 @@
       "seriesTitle": "BoJack Horseman",
       "seasonNumber": 2,
       "avgRating": 8.2,
-      "totalVotes": 88843.0,
+      "totalVotes": 89114.0,
       "episodeCount": 12
     },
     {
@@ -3224,7 +3224,7 @@
       "seriesTitle": "BoJack Horseman",
       "seasonNumber": 3,
       "avgRating": 8.417,
-      "totalVotes": 99113.0,
+      "totalVotes": 99449.0,
       "episodeCount": 12
     },
     {
@@ -3232,7 +3232,7 @@
       "seriesTitle": "BoJack Horseman",
       "seasonNumber": 4,
       "avgRating": 8.492,
-      "totalVotes": 102202.0,
+      "totalVotes": 102531.0,
       "episodeCount": 12
     },
     {
@@ -3240,7 +3240,7 @@
       "seriesTitle": "BoJack Horseman",
       "seasonNumber": 5,
       "avgRating": 8.692,
-      "totalVotes": 103345.0,
+      "totalVotes": 103634.0,
       "episodeCount": 12
     },
     {
@@ -3248,7 +3248,7 @@
       "seriesTitle": "BoJack Horseman",
       "seasonNumber": 6,
       "avgRating": 8.806,
-      "totalVotes": 141032.0,
+      "totalVotes": 141472.0,
       "episodeCount": 16
     },
     {
@@ -3256,7 +3256,7 @@
       "seriesTitle": "Brooklyn Nine-Nine",
       "seasonNumber": 1,
       "avgRating": 7.923,
-      "totalVotes": 112793.0,
+      "totalVotes": 112920.0,
       "episodeCount": 22
     },
     {
@@ -3264,7 +3264,7 @@
       "seriesTitle": "Brooklyn Nine-Nine",
       "seasonNumber": 2,
       "avgRating": 8.009,
-      "totalVotes": 95921.0,
+      "totalVotes": 96084.0,
       "episodeCount": 23
     },
     {
@@ -3272,7 +3272,7 @@
       "seriesTitle": "Brooklyn Nine-Nine",
       "seasonNumber": 3,
       "avgRating": 7.987,
-      "totalVotes": 88275.0,
+      "totalVotes": 88393.0,
       "episodeCount": 23
     },
     {
@@ -3280,7 +3280,7 @@
       "seriesTitle": "Brooklyn Nine-Nine",
       "seasonNumber": 4,
       "avgRating": 8.059,
-      "totalVotes": 80442.0,
+      "totalVotes": 80554.0,
       "episodeCount": 22
     },
     {
@@ -3288,7 +3288,7 @@
       "seriesTitle": "Brooklyn Nine-Nine",
       "seasonNumber": 5,
       "avgRating": 8.186,
-      "totalVotes": 89326.0,
+      "totalVotes": 89406.0,
       "episodeCount": 22
     },
     {
@@ -3296,7 +3296,7 @@
       "seriesTitle": "Brooklyn Nine-Nine",
       "seasonNumber": 6,
       "avgRating": 7.939,
-      "totalVotes": 68757.0,
+      "totalVotes": 68910.0,
       "episodeCount": 18
     },
     {
@@ -3304,7 +3304,7 @@
       "seriesTitle": "Brooklyn Nine-Nine",
       "seasonNumber": 7,
       "avgRating": 8.162,
-      "totalVotes": 45421.0,
+      "totalVotes": 45482.0,
       "episodeCount": 13
     },
     {
@@ -3312,15 +3312,39 @@
       "seriesTitle": "Brooklyn Nine-Nine",
       "seasonNumber": 8,
       "avgRating": 7.58,
-      "totalVotes": 45604.0,
+      "totalVotes": 45662.0,
       "episodeCount": 10
+    },
+    {
+      "seriesTconst": "tt7631058",
+      "seriesTitle": "The Lord of the Rings: The Rings of Power",
+      "seasonNumber": 1,
+      "avgRating": 7.225,
+      "totalVotes": 390853.0,
+      "episodeCount": 8
+    },
+    {
+      "seriesTconst": "tt7631058",
+      "seriesTitle": "The Lord of the Rings: The Rings of Power",
+      "seasonNumber": 2,
+      "avgRating": 7.138,
+      "totalVotes": 200840.0,
+      "episodeCount": 8
+    },
+    {
+      "seriesTconst": "tt7631058",
+      "seriesTitle": "The Lord of the Rings: The Rings of Power",
+      "seasonNumber": 3,
+      "avgRating": 7.0,
+      "totalVotes": 25267.0,
+      "episodeCount": 6
     },
     {
       "seriesTconst": "tt0203259",
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 1,
       "avgRating": 7.891,
-      "totalVotes": 31677.0,
+      "totalVotes": 31762.0,
       "episodeCount": 22
     },
     {
@@ -3328,7 +3352,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 2,
       "avgRating": 8.048,
-      "totalVotes": 25760.0,
+      "totalVotes": 25792.0,
       "episodeCount": 21
     },
     {
@@ -3336,7 +3360,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 3,
       "avgRating": 8.122,
-      "totalVotes": 26924.0,
+      "totalVotes": 26972.0,
       "episodeCount": 23
     },
     {
@@ -3344,7 +3368,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 4,
       "avgRating": 8.16,
-      "totalVotes": 28232.0,
+      "totalVotes": 28270.0,
       "episodeCount": 25
     },
     {
@@ -3352,7 +3376,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 5,
       "avgRating": 8.16,
-      "totalVotes": 27679.0,
+      "totalVotes": 27750.0,
       "episodeCount": 25
     },
     {
@@ -3360,7 +3384,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 6,
       "avgRating": 8.13,
-      "totalVotes": 31232.0,
+      "totalVotes": 31297.0,
       "episodeCount": 23
     },
     {
@@ -3368,7 +3392,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 7,
       "avgRating": 8.114,
-      "totalVotes": 28978.0,
+      "totalVotes": 29043.0,
       "episodeCount": 22
     },
     {
@@ -3376,7 +3400,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 8,
       "avgRating": 8.068,
-      "totalVotes": 25036.0,
+      "totalVotes": 25093.0,
       "episodeCount": 22
     },
     {
@@ -3384,7 +3408,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 9,
       "avgRating": 8.105,
-      "totalVotes": 25737.0,
+      "totalVotes": 25786.0,
       "episodeCount": 19
     },
     {
@@ -3392,7 +3416,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 10,
       "avgRating": 8.164,
-      "totalVotes": 27428.0,
+      "totalVotes": 27475.0,
       "episodeCount": 22
     },
     {
@@ -3400,7 +3424,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 11,
       "avgRating": 7.971,
-      "totalVotes": 27200.0,
+      "totalVotes": 27236.0,
       "episodeCount": 24
     },
     {
@@ -3408,15 +3432,15 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 12,
       "avgRating": 8.033,
-      "totalVotes": 29388.0,
+      "totalVotes": 29418.0,
       "episodeCount": 24
     },
     {
       "seriesTconst": "tt0203259",
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 13,
-      "avgRating": 7.9,
-      "totalVotes": 25478.0,
+      "avgRating": 7.896,
+      "totalVotes": 25520.0,
       "episodeCount": 23
     },
     {
@@ -3424,7 +3448,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 14,
       "avgRating": 8.067,
-      "totalVotes": 27878.0,
+      "totalVotes": 27932.0,
       "episodeCount": 24
     },
     {
@@ -3432,7 +3456,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 15,
       "avgRating": 7.958,
-      "totalVotes": 25891.0,
+      "totalVotes": 25982.0,
       "episodeCount": 24
     },
     {
@@ -3440,7 +3464,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 16,
       "avgRating": 7.474,
-      "totalVotes": 26614.0,
+      "totalVotes": 26663.0,
       "episodeCount": 23
     },
     {
@@ -3448,7 +3472,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 17,
       "avgRating": 8.052,
-      "totalVotes": 26264.0,
+      "totalVotes": 26303.0,
       "episodeCount": 23
     },
     {
@@ -3456,7 +3480,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 18,
       "avgRating": 7.629,
-      "totalVotes": 21980.0,
+      "totalVotes": 22010.0,
       "episodeCount": 21
     },
     {
@@ -3464,7 +3488,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 19,
       "avgRating": 7.775,
-      "totalVotes": 25527.0,
+      "totalVotes": 25556.0,
       "episodeCount": 24
     },
     {
@@ -3472,7 +3496,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 20,
       "avgRating": 7.75,
-      "totalVotes": 21893.0,
+      "totalVotes": 21938.0,
       "episodeCount": 24
     },
     {
@@ -3480,7 +3504,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 21,
       "avgRating": 7.85,
-      "totalVotes": 12281.0,
+      "totalVotes": 12329.0,
       "episodeCount": 20
     },
     {
@@ -3488,7 +3512,7 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 22,
       "avgRating": 7.656,
-      "totalVotes": 10961.0,
+      "totalVotes": 10984.0,
       "episodeCount": 16
     },
     {
@@ -3496,15 +3520,15 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 23,
       "avgRating": 7.855,
-      "totalVotes": 12385.0,
+      "totalVotes": 12415.0,
       "episodeCount": 22
     },
     {
       "seriesTconst": "tt0203259",
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 24,
-      "avgRating": 7.686,
-      "totalVotes": 11064.0,
+      "avgRating": 7.682,
+      "totalVotes": 11103.0,
       "episodeCount": 22
     },
     {
@@ -3512,15 +3536,15 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 25,
       "avgRating": 7.5,
-      "totalVotes": 6607.0,
+      "totalVotes": 6640.0,
       "episodeCount": 13
     },
     {
       "seriesTconst": "tt0203259",
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 26,
-      "avgRating": 7.691,
-      "totalVotes": 9112.0,
+      "avgRating": 7.695,
+      "totalVotes": 9141.0,
       "episodeCount": 22
     },
     {
@@ -3528,120 +3552,16 @@
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 27,
       "avgRating": 7.881,
-      "totalVotes": 7410.0,
+      "totalVotes": 7457.0,
       "episodeCount": 21
     },
     {
       "seriesTconst": "tt0203259",
       "seriesTitle": "Law & Order: Special Victims Unit",
       "seasonNumber": 28,
-      "avgRating": 7.983,
-      "totalVotes": 1310.0,
+      "avgRating": 7.967,
+      "totalVotes": 1455.0,
       "episodeCount": 6
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 1,
-      "avgRating": 7.992,
-      "totalVotes": 84536.0,
-      "episodeCount": 12
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 2,
-      "avgRating": 8.315,
-      "totalVotes": 77278.0,
-      "episodeCount": 13
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 3,
-      "avgRating": 7.969,
-      "totalVotes": 68571.0,
-      "episodeCount": 13
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 4,
-      "avgRating": 7.946,
-      "totalVotes": 59850.0,
-      "episodeCount": 13
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 5,
-      "avgRating": 7.792,
-      "totalVotes": 50295.0,
-      "episodeCount": 12
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 6,
-      "avgRating": 7.66,
-      "totalVotes": 41458.0,
-      "episodeCount": 10
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 7,
-      "avgRating": 7.218,
-      "totalVotes": 40960.0,
-      "episodeCount": 11
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 8,
-      "avgRating": 7.97,
-      "totalVotes": 46493.0,
-      "episodeCount": 10
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 9,
-      "avgRating": 7.8,
-      "totalVotes": 32599.0,
-      "episodeCount": 9
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 10,
-      "avgRating": 6.61,
-      "totalVotes": 36352.0,
-      "episodeCount": 10
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 11,
-      "avgRating": 5.82,
-      "totalVotes": 23688.0,
-      "episodeCount": 10
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 12,
-      "avgRating": 5.311,
-      "totalVotes": 18862.0,
-      "episodeCount": 9
-    },
-    {
-      "seriesTconst": "tt1844624",
-      "seriesTitle": "American Horror Story",
-      "seasonNumber": 13,
-      "avgRating": 5.546,
-      "totalVotes": 24472.0,
-      "episodeCount": 13
     }
   ]
 }

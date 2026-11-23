@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-16T15:23:27+00:00",
-  "snapshotDate": "2026-11-16",
+  "generatedAt": "2026-11-23T17:48:39+00:00",
+  "snapshotDate": "2026-11-23",
   "rows": 50,
   "data": [
     {
@@ -76,19 +76,19 @@
       "qualityDrop": 5.4
     },
     {
-      "seriesTconst": "tt0063890",
-      "seriesTitle": "The David Frost Show",
-      "season1Rating": 6.5,
-      "lastSeasonRating": 1.2,
-      "lastSeason": 4,
-      "qualityDrop": 5.3
-    },
-    {
       "seriesTconst": "tt0121016",
       "seriesTitle": "Die Rudi Carrell Show",
       "season1Rating": 9.3,
       "lastSeasonRating": 4.0,
       "lastSeason": 2,
+      "qualityDrop": 5.3
+    },
+    {
+      "seriesTconst": "tt0063890",
+      "seriesTitle": "The David Frost Show",
+      "season1Rating": 6.5,
+      "lastSeasonRating": 1.2,
+      "lastSeason": 4,
       "qualityDrop": 5.3
     },
     {
@@ -246,24 +246,24 @@
     {
       "seriesTconst": "tt0329829",
       "seriesTitle": "Fireman Sam",
-      "season1Rating": 8.363,
+      "season1Rating": 8.362,
       "lastSeasonRating": 3.977,
       "lastSeason": 16,
-      "qualityDrop": 4.386
-    },
-    {
-      "seriesTconst": "tt0115367",
-      "seriesTitle": "Sparks",
-      "season1Rating": 8.6,
-      "lastSeasonRating": 4.3,
-      "lastSeason": 2,
-      "qualityDrop": 4.3
+      "qualityDrop": 4.385
     },
     {
       "seriesTconst": "tt1141678",
       "seriesTitle": "Inspektor Rolle",
       "season1Rating": 7.7,
       "lastSeasonRating": 3.4,
+      "lastSeason": 2,
+      "qualityDrop": 4.3
+    },
+    {
+      "seriesTconst": "tt0115367",
+      "seriesTitle": "Sparks",
+      "season1Rating": 8.6,
+      "lastSeasonRating": 4.3,
       "lastSeason": 2,
       "qualityDrop": 4.3
     },
@@ -292,36 +292,20 @@
       "qualityDrop": 4.2
     },
     {
-      "seriesTconst": "tt17736900",
-      "seriesTitle": "Lock Upp",
-      "season1Rating": 8.286,
-      "lastSeasonRating": 4.1,
-      "lastSeason": 2,
-      "qualityDrop": 4.186
-    },
-    {
       "seriesTconst": "tt0856757",
       "seriesTitle": "Leaf Cast",
-      "season1Rating": 7.005,
+      "season1Rating": 7.008,
       "lastSeasonRating": 2.833,
       "lastSeason": 5,
-      "qualityDrop": 4.172
+      "qualityDrop": 4.175
     },
     {
       "seriesTconst": "tt31323246",
       "seriesTitle": "Hot Ones Versus",
-      "season1Rating": 6.76,
+      "season1Rating": 6.74,
       "lastSeasonRating": 2.6,
       "lastSeason": 9,
-      "qualityDrop": 4.16
-    },
-    {
-      "seriesTconst": "tt0344743",
-      "seriesTitle": "V.I.P.-Schaukel",
-      "season1Rating": 7.0,
-      "lastSeasonRating": 2.9,
-      "lastSeason": 7,
-      "qualityDrop": 4.1
+      "qualityDrop": 4.14
     },
     {
       "seriesTconst": "tt1724588",
@@ -332,12 +316,28 @@
       "qualityDrop": 4.1
     },
     {
+      "seriesTconst": "tt0344743",
+      "seriesTitle": "V.I.P.-Schaukel",
+      "season1Rating": 7.0,
+      "lastSeasonRating": 2.9,
+      "lastSeason": 7,
+      "qualityDrop": 4.1
+    },
+    {
       "seriesTconst": "tt1756927",
       "seriesTitle": "American Restoration",
       "season1Rating": 7.25,
       "lastSeasonRating": 3.15,
       "lastSeason": 7,
       "qualityDrop": 4.1
+    },
+    {
+      "seriesTconst": "tt17736900",
+      "seriesTitle": "Lock Upp",
+      "season1Rating": 8.286,
+      "lastSeasonRating": 4.2,
+      "lastSeason": 2,
+      "qualityDrop": 4.086
     },
     {
       "seriesTconst": "tt0315709",
@@ -382,10 +382,10 @@
     {
       "seriesTconst": "tt5180504",
       "seriesTitle": "The Witcher",
-      "season1Rating": 8.288,
-      "lastSeasonRating": 4.388,
+      "season1Rating": 8.287,
+      "lastSeasonRating": 4.4,
       "lastSeason": 4,
-      "qualityDrop": 3.9
+      "qualityDrop": 3.887
     },
     {
       "seriesTconst": "tt0112097",
