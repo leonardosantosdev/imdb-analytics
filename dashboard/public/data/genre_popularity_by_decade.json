@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-23T17:48:39+00:00",
-  "snapshotDate": "2026-11-23",
+  "generatedAt": "2026-11-30T18:52:22+00:00",
+  "snapshotDate": "2026-11-30",
   "rows": 152,
   "data": [
     {
@@ -13,19 +13,19 @@
       "decade": 1900,
       "genre": "Drama",
       "titleCount": 20,
-      "totalVotes": 1666.0
+      "totalVotes": 1668.0
     },
     {
       "decade": 1900,
       "genre": "Adventure",
       "titleCount": 3,
-      "totalVotes": 1227.0
+      "totalVotes": 1228.0
     },
     {
       "decade": 1900,
       "genre": "Action",
       "titleCount": 2,
-      "totalVotes": 1120.0
+      "totalVotes": 1121.0
     },
     {
       "decade": 1900,
@@ -55,67 +55,67 @@
       "decade": 1910,
       "genre": "Drama",
       "titleCount": 1357,
-      "totalVotes": 226018.0
+      "totalVotes": 226137.0
     },
     {
       "decade": 1910,
       "genre": "Romance",
       "titleCount": 226,
-      "totalVotes": 53939.0
+      "totalVotes": 53956.0
     },
     {
       "decade": 1910,
       "genre": "Comedy",
       "titleCount": 287,
-      "totalVotes": 48425.0
+      "totalVotes": 48449.0
     },
     {
       "decade": 1910,
       "genre": "Adventure",
       "titleCount": 327,
-      "totalVotes": 44082.0
+      "totalVotes": 44109.0
     },
     {
       "decade": 1910,
       "genre": "Crime",
       "titleCount": 144,
-      "totalVotes": 33307.0
+      "totalVotes": 33331.0
     },
     {
       "decade": 1910,
       "genre": "Fantasy",
       "titleCount": 50,
-      "totalVotes": 20863.0
+      "totalVotes": 20876.0
     },
     {
       "decade": 1910,
       "genre": "Action",
       "titleCount": 119,
-      "totalVotes": 19140.0
+      "totalVotes": 19158.0
     },
     {
       "decade": 1910,
       "genre": "Horror",
       "titleCount": 63,
-      "totalVotes": 16905.0
+      "totalVotes": 16923.0
     },
     {
       "decade": 1910,
       "genre": "Mystery",
       "titleCount": 57,
-      "totalVotes": 9369.0
+      "totalVotes": 9379.0
     },
     {
       "decade": 1910,
       "genre": "Sci-Fi",
       "titleCount": 25,
-      "totalVotes": 5425.0
+      "totalVotes": 5430.0
     },
     {
       "decade": 1910,
       "genre": "Thriller",
       "titleCount": 35,
-      "totalVotes": 2233.0
+      "totalVotes": 2239.0
     },
     {
       "decade": 1910,
@@ -127,793 +127,793 @@
       "decade": 1920,
       "genre": "Drama",
       "titleCount": 2600,
-      "totalVotes": 1525249.0
+      "totalVotes": 1526038.0
     },
     {
       "decade": 1920,
       "genre": "Comedy",
-      "titleCount": 842,
-      "totalVotes": 837702.0
+      "titleCount": 843,
+      "totalVotes": 838226.0
     },
     {
       "decade": 1920,
       "genre": "Romance",
       "titleCount": 826,
-      "totalVotes": 633139.0
+      "totalVotes": 633549.0
     },
     {
       "decade": 1920,
       "genre": "Horror",
       "titleCount": 98,
-      "totalVotes": 391503.0
+      "totalVotes": 391774.0
     },
     {
       "decade": 1920,
       "genre": "Adventure",
       "titleCount": 772,
-      "totalVotes": 387453.0
+      "totalVotes": 387691.0
     },
     {
       "decade": 1920,
       "genre": "Action",
       "titleCount": 416,
-      "totalVotes": 301661.0
+      "totalVotes": 301858.0
     },
     {
       "decade": 1920,
       "genre": "Fantasy",
       "titleCount": 80,
-      "totalVotes": 251412.0
+      "totalVotes": 251598.0
     },
     {
       "decade": 1920,
       "genre": "Thriller",
       "titleCount": 59,
-      "totalVotes": 222876.0
+      "totalVotes": 223015.0
     },
     {
       "decade": 1920,
       "genre": "Sci-Fi",
       "titleCount": 25,
-      "totalVotes": 216342.0
+      "totalVotes": 216474.0
     },
     {
       "decade": 1920,
       "genre": "Mystery",
       "titleCount": 114,
-      "totalVotes": 162582.0
+      "totalVotes": 162715.0
     },
     {
       "decade": 1920,
       "genre": "Crime",
       "titleCount": 296,
-      "totalVotes": 119767.0
+      "totalVotes": 119881.0
     },
     {
       "decade": 1920,
       "genre": "Animation",
       "titleCount": 10,
-      "totalVotes": 8449.0
+      "totalVotes": 8467.0
     },
     {
       "decade": 1930,
       "genre": "Drama",
       "titleCount": 5360,
-      "totalVotes": 4363946.0
+      "totalVotes": 4367424.0
     },
     {
       "decade": 1930,
       "genre": "Romance",
       "titleCount": 2210,
-      "totalVotes": 2726294.0
+      "totalVotes": 2728297.0
     },
     {
       "decade": 1930,
       "genre": "Comedy",
       "titleCount": 3159,
-      "totalVotes": 2588467.0
+      "totalVotes": 2590380.0
     },
     {
       "decade": 1930,
       "genre": "Adventure",
       "titleCount": 808,
-      "totalVotes": 1442681.0
+      "totalVotes": 1443648.0
     },
     {
       "decade": 1930,
       "genre": "Crime",
       "titleCount": 1350,
-      "totalVotes": 1325551.0
+      "totalVotes": 1326825.0
     },
     {
       "decade": 1930,
       "genre": "Mystery",
       "titleCount": 569,
-      "totalVotes": 774056.0
+      "totalVotes": 774710.0
     },
     {
       "decade": 1930,
       "genre": "Fantasy",
       "titleCount": 102,
-      "totalVotes": 731086.0
+      "totalVotes": 731658.0
     },
     {
       "decade": 1930,
       "genre": "Horror",
       "titleCount": 145,
-      "totalVotes": 720685.0
+      "totalVotes": 721155.0
     },
     {
       "decade": 1930,
       "genre": "Thriller",
       "titleCount": 137,
-      "totalVotes": 410078.0
+      "totalVotes": 410354.0
     },
     {
       "decade": 1930,
       "genre": "Action",
       "titleCount": 656,
-      "totalVotes": 343004.0
+      "totalVotes": 343264.0
     },
     {
       "decade": 1930,
       "genre": "Sci-Fi",
       "titleCount": 57,
-      "totalVotes": 291570.0
+      "totalVotes": 291753.0
     },
     {
       "decade": 1930,
       "genre": "Animation",
       "titleCount": 20,
-      "totalVotes": 250316.0
+      "totalVotes": 250448.0
     },
     {
       "decade": 1940,
       "genre": "Drama",
-      "titleCount": 5575,
-      "totalVotes": 9262683.0
+      "titleCount": 5578,
+      "totalVotes": 9269902.0
     },
     {
       "decade": 1940,
       "genre": "Romance",
-      "titleCount": 1657,
-      "totalVotes": 3067522.0
+      "titleCount": 1658,
+      "totalVotes": 3069723.0
     },
     {
       "decade": 1940,
       "genre": "Comedy",
       "titleCount": 3045,
-      "totalVotes": 2652578.0
+      "totalVotes": 2655027.0
     },
     {
       "decade": 1940,
       "genre": "Crime",
       "titleCount": 1207,
-      "totalVotes": 2396258.0
+      "totalVotes": 2398638.0
     },
     {
       "decade": 1940,
       "genre": "Mystery",
       "titleCount": 511,
-      "totalVotes": 2010652.0
+      "totalVotes": 2011914.0
     },
     {
       "decade": 1940,
       "genre": "Adventure",
       "titleCount": 780,
-      "totalVotes": 1269121.0
+      "totalVotes": 1269969.0
     },
     {
       "decade": 1940,
       "genre": "Fantasy",
-      "titleCount": 197,
-      "totalVotes": 1171684.0
+      "titleCount": 198,
+      "totalVotes": 1172562.0
     },
     {
       "decade": 1940,
       "genre": "Animation",
       "titleCount": 53,
-      "totalVotes": 702212.0
+      "totalVotes": 702586.0
     },
     {
       "decade": 1940,
       "genre": "Horror",
       "titleCount": 190,
-      "totalVotes": 484187.0
+      "totalVotes": 484510.0
     },
     {
       "decade": 1940,
       "genre": "Action",
       "titleCount": 512,
-      "totalVotes": 455906.0
+      "totalVotes": 456277.0
     },
     {
       "decade": 1940,
       "genre": "Thriller",
       "titleCount": 220,
-      "totalVotes": 452329.0
+      "totalVotes": 452718.0
     },
     {
       "decade": 1940,
       "genre": "Sci-Fi",
       "titleCount": 50,
-      "totalVotes": 78849.0
+      "totalVotes": 78901.0
     },
     {
       "decade": 1950,
       "genre": "Drama",
-      "titleCount": 8377,
-      "totalVotes": 14088141.0
+      "titleCount": 8384,
+      "totalVotes": 14098757.0
     },
     {
       "decade": 1950,
       "genre": "Crime",
       "titleCount": 1849,
-      "totalVotes": 4349107.0
+      "totalVotes": 4352852.0
     },
     {
       "decade": 1950,
       "genre": "Romance",
-      "titleCount": 2111,
-      "totalVotes": 4032555.0
+      "titleCount": 2112,
+      "totalVotes": 4035344.0
     },
     {
       "decade": 1950,
       "genre": "Comedy",
-      "titleCount": 4188,
-      "totalVotes": 3635617.0
+      "titleCount": 4191,
+      "totalVotes": 3638204.0
     },
     {
       "decade": 1950,
       "genre": "Adventure",
-      "titleCount": 1349,
-      "totalVotes": 3204926.0
+      "titleCount": 1350,
+      "totalVotes": 3207123.0
     },
     {
       "decade": 1950,
       "genre": "Mystery",
       "titleCount": 449,
-      "totalVotes": 2408415.0
+      "totalVotes": 2409962.0
     },
     {
       "decade": 1950,
       "genre": "Thriller",
       "titleCount": 477,
-      "totalVotes": 2156742.0
+      "totalVotes": 2158262.0
     },
     {
       "decade": 1950,
       "genre": "Action",
       "titleCount": 800,
-      "totalVotes": 1488867.0
+      "totalVotes": 1489890.0
     },
     {
       "decade": 1950,
       "genre": "Horror",
       "titleCount": 342,
-      "totalVotes": 1244822.0
+      "totalVotes": 1245875.0
     },
     {
       "decade": 1950,
       "genre": "Sci-Fi",
       "titleCount": 268,
-      "totalVotes": 1070122.0
+      "totalVotes": 1071034.0
     },
     {
       "decade": 1950,
       "genre": "Fantasy",
       "titleCount": 393,
-      "totalVotes": 983017.0
+      "totalVotes": 983804.0
     },
     {
       "decade": 1950,
       "genre": "Animation",
-      "titleCount": 108,
-      "totalVotes": 940503.0
+      "titleCount": 109,
+      "totalVotes": 941119.0
     },
     {
       "decade": 1960,
       "genre": "Drama",
-      "titleCount": 10418,
-      "totalVotes": 16905133.0
+      "titleCount": 10423,
+      "totalVotes": 16916857.0
     },
     {
       "decade": 1960,
       "genre": "Adventure",
-      "titleCount": 2225,
-      "totalVotes": 7524365.0
+      "titleCount": 2228,
+      "totalVotes": 7536577.0
     },
     {
       "decade": 1960,
       "genre": "Comedy",
-      "titleCount": 5591,
-      "totalVotes": 7389803.0
+      "titleCount": 5597,
+      "totalVotes": 7396046.0
     },
     {
       "decade": 1960,
       "genre": "Romance",
       "titleCount": 2616,
-      "totalVotes": 3702716.0
+      "totalVotes": 3705274.0
     },
     {
       "decade": 1960,
       "genre": "Crime",
-      "titleCount": 2432,
-      "totalVotes": 3675437.0
+      "titleCount": 2434,
+      "totalVotes": 3678282.0
     },
     {
       "decade": 1960,
       "genre": "Thriller",
       "titleCount": 904,
-      "totalVotes": 3620253.0
+      "totalVotes": 3624232.0
     },
     {
       "decade": 1960,
       "genre": "Action",
-      "titleCount": 1865,
-      "totalVotes": 3533494.0
+      "titleCount": 1867,
+      "totalVotes": 3537412.0
     },
     {
       "decade": 1960,
       "genre": "Horror",
-      "titleCount": 742,
-      "totalVotes": 3130940.0
+      "titleCount": 743,
+      "totalVotes": 3133090.0
     },
     {
       "decade": 1960,
       "genre": "Mystery",
-      "titleCount": 704,
-      "totalVotes": 2467352.0
+      "titleCount": 705,
+      "totalVotes": 2469194.0
     },
     {
       "decade": 1960,
       "genre": "Sci-Fi",
       "titleCount": 395,
-      "totalVotes": 1872504.0
+      "totalVotes": 1873808.0
     },
     {
       "decade": 1960,
       "genre": "Fantasy",
-      "titleCount": 609,
-      "totalVotes": 1061124.0
+      "titleCount": 610,
+      "totalVotes": 1062126.0
     },
     {
       "decade": 1960,
       "genre": "Animation",
       "titleCount": 379,
-      "totalVotes": 1034979.0
+      "totalVotes": 1035726.0
     },
     {
       "decade": 1970,
       "genre": "Drama",
-      "titleCount": 12928,
-      "totalVotes": 25259356.0
+      "titleCount": 12936,
+      "totalVotes": 25278903.0
     },
     {
       "decade": 1970,
       "genre": "Crime",
       "titleCount": 3006,
-      "totalVotes": 11952716.0
+      "totalVotes": 11960801.0
     },
     {
       "decade": 1970,
       "genre": "Comedy",
-      "titleCount": 6750,
-      "totalVotes": 10894842.0
+      "titleCount": 6753,
+      "totalVotes": 10901911.0
     },
     {
       "decade": 1970,
       "genre": "Adventure",
       "titleCount": 2448,
-      "totalVotes": 8414772.0
+      "totalVotes": 8419738.0
     },
     {
       "decade": 1970,
       "genre": "Action",
-      "titleCount": 3369,
-      "totalVotes": 7428044.0
+      "titleCount": 3370,
+      "totalVotes": 7433802.0
     },
     {
       "decade": 1970,
       "genre": "Horror",
       "titleCount": 1385,
-      "totalVotes": 7152209.0
+      "totalVotes": 7157622.0
     },
     {
       "decade": 1970,
       "genre": "Thriller",
-      "titleCount": 1408,
-      "totalVotes": 5709555.0
+      "titleCount": 1409,
+      "totalVotes": 5714327.0
     },
     {
       "decade": 1970,
       "genre": "Sci-Fi",
       "titleCount": 510,
-      "totalVotes": 4996530.0
+      "totalVotes": 4999548.0
     },
     {
       "decade": 1970,
       "genre": "Mystery",
       "titleCount": 876,
-      "totalVotes": 4019506.0
+      "totalVotes": 4022373.0
     },
     {
       "decade": 1970,
       "genre": "Fantasy",
-      "titleCount": 814,
-      "totalVotes": 3359393.0
+      "titleCount": 815,
+      "totalVotes": 3362365.0
     },
     {
       "decade": 1970,
       "genre": "Romance",
-      "titleCount": 2509,
-      "totalVotes": 3152066.0
+      "titleCount": 2510,
+      "totalVotes": 3154290.0
     },
     {
       "decade": 1970,
       "genre": "Animation",
-      "titleCount": 654,
-      "totalVotes": 1085743.0
+      "titleCount": 655,
+      "totalVotes": 1086608.0
     },
     {
       "decade": 1980,
       "genre": "Drama",
-      "titleCount": 14467,
-      "totalVotes": 35486550.0
+      "titleCount": 14475,
+      "totalVotes": 35520173.0
     },
     {
       "decade": 1980,
       "genre": "Comedy",
-      "titleCount": 8119,
-      "totalVotes": 31303316.0
+      "titleCount": 8118,
+      "totalVotes": 31319317.0
     },
     {
       "decade": 1980,
       "genre": "Adventure",
-      "titleCount": 2279,
-      "totalVotes": 25548746.0
+      "titleCount": 2280,
+      "totalVotes": 25564531.0
     },
     {
       "decade": 1980,
       "genre": "Action",
-      "titleCount": 4312,
-      "totalVotes": 21554479.0
+      "titleCount": 4313,
+      "totalVotes": 21569293.0
     },
     {
       "decade": 1980,
       "genre": "Crime",
-      "titleCount": 2888,
-      "totalVotes": 13279724.0
+      "titleCount": 2889,
+      "totalVotes": 13289181.0
     },
     {
       "decade": 1980,
       "genre": "Horror",
-      "titleCount": 1758,
-      "totalVotes": 13095353.0
+      "titleCount": 1757,
+      "totalVotes": 13099288.0
     },
     {
       "decade": 1980,
       "genre": "Sci-Fi",
       "titleCount": 813,
-      "totalVotes": 13000792.0
+      "totalVotes": 13009744.0
     },
     {
       "decade": 1980,
       "genre": "Thriller",
-      "titleCount": 1815,
-      "totalVotes": 10086158.0
+      "titleCount": 1817,
+      "totalVotes": 10100291.0
     },
     {
       "decade": 1980,
       "genre": "Fantasy",
-      "titleCount": 1155,
-      "totalVotes": 9095859.0
+      "titleCount": 1156,
+      "totalVotes": 9101791.0
     },
     {
       "decade": 1980,
       "genre": "Romance",
       "titleCount": 2848,
-      "totalVotes": 7575435.0
+      "totalVotes": 7580854.0
     },
     {
       "decade": 1980,
       "genre": "Animation",
-      "titleCount": 1197,
-      "totalVotes": 4825545.0
+      "titleCount": 1198,
+      "totalVotes": 4829242.0
     },
     {
       "decade": 1980,
       "genre": "Mystery",
       "titleCount": 960,
-      "totalVotes": 4733355.0
+      "totalVotes": 4737524.0
     },
     {
       "decade": 1990,
       "genre": "Drama",
-      "titleCount": 16214,
-      "totalVotes": 108876654.0
+      "titleCount": 16220,
+      "totalVotes": 108943375.0
     },
     {
       "decade": 1990,
       "genre": "Comedy",
-      "titleCount": 10768,
-      "totalVotes": 63307829.0
+      "titleCount": 10775,
+      "totalVotes": 63347939.0
     },
     {
       "decade": 1990,
       "genre": "Crime",
       "titleCount": 3692,
-      "totalVotes": 53087444.0
+      "totalVotes": 53120059.0
     },
     {
       "decade": 1990,
       "genre": "Action",
-      "titleCount": 5206,
-      "totalVotes": 45226140.0
+      "titleCount": 5209,
+      "totalVotes": 45252418.0
     },
     {
       "decade": 1990,
       "genre": "Adventure",
-      "titleCount": 2351,
-      "totalVotes": 38002227.0
+      "titleCount": 2353,
+      "totalVotes": 38024958.0
     },
     {
       "decade": 1990,
       "genre": "Romance",
-      "titleCount": 4314,
-      "totalVotes": 29203882.0
+      "titleCount": 4318,
+      "totalVotes": 29221495.0
     },
     {
       "decade": 1990,
       "genre": "Thriller",
       "titleCount": 2691,
-      "totalVotes": 27076786.0
+      "totalVotes": 27093917.0
     },
     {
       "decade": 1990,
       "genre": "Sci-Fi",
       "titleCount": 926,
-      "totalVotes": 18677636.0
+      "totalVotes": 18687240.0
     },
     {
       "decade": 1990,
       "genre": "Mystery",
-      "titleCount": 1176,
-      "totalVotes": 18241985.0
+      "titleCount": 1177,
+      "totalVotes": 18253832.0
     },
     {
       "decade": 1990,
       "genre": "Fantasy",
-      "titleCount": 1365,
-      "totalVotes": 16366216.0
+      "titleCount": 1366,
+      "totalVotes": 16376064.0
     },
     {
       "decade": 1990,
       "genre": "Animation",
-      "titleCount": 1928,
-      "totalVotes": 14716999.0
+      "titleCount": 1932,
+      "totalVotes": 14726928.0
     },
     {
       "decade": 1990,
       "genre": "Horror",
-      "titleCount": 1616,
-      "totalVotes": 13445137.0
+      "titleCount": 1615,
+      "totalVotes": 13453173.0
     },
     {
       "decade": 2000,
       "genre": "Drama",
-      "titleCount": 27819,
-      "totalVotes": 187753594.0
+      "titleCount": 27827,
+      "totalVotes": 187850438.0
     },
     {
       "decade": 2000,
       "genre": "Comedy",
-      "titleCount": 19105,
-      "totalVotes": 120771869.0
+      "titleCount": 19111,
+      "totalVotes": 120838123.0
     },
     {
       "decade": 2000,
       "genre": "Action",
-      "titleCount": 6349,
-      "totalVotes": 104664855.0
+      "titleCount": 6351,
+      "totalVotes": 104720714.0
     },
     {
       "decade": 2000,
       "genre": "Adventure",
-      "titleCount": 3649,
-      "totalVotes": 95114783.0
+      "titleCount": 3650,
+      "totalVotes": 95171885.0
     },
     {
       "decade": 2000,
       "genre": "Crime",
-      "titleCount": 5122,
-      "totalVotes": 79192110.0
+      "titleCount": 5124,
+      "totalVotes": 79234130.0
     },
     {
       "decade": 2000,
       "genre": "Thriller",
-      "titleCount": 4463,
-      "totalVotes": 69483858.0
+      "titleCount": 4464,
+      "totalVotes": 69519935.0
     },
     {
       "decade": 2000,
       "genre": "Romance",
-      "titleCount": 7661,
-      "totalVotes": 54764842.0
+      "titleCount": 7664,
+      "totalVotes": 54793247.0
     },
     {
       "decade": 2000,
       "genre": "Mystery",
       "titleCount": 2436,
-      "totalVotes": 46380133.0
+      "totalVotes": 46405026.0
     },
     {
       "decade": 2000,
       "genre": "Fantasy",
-      "titleCount": 2121,
-      "totalVotes": 43600378.0
+      "titleCount": 2122,
+      "totalVotes": 43625195.0
     },
     {
       "decade": 2000,
       "genre": "Sci-Fi",
       "titleCount": 1394,
-      "totalVotes": 40047759.0
+      "totalVotes": 40067325.0
     },
     {
       "decade": 2000,
       "genre": "Horror",
-      "titleCount": 3892,
-      "totalVotes": 32284309.0
+      "titleCount": 3893,
+      "totalVotes": 32301015.0
     },
     {
       "decade": 2000,
       "genre": "Animation",
-      "titleCount": 3617,
-      "totalVotes": 30416652.0
+      "titleCount": 3618,
+      "totalVotes": 30438622.0
     },
     {
       "decade": 2010,
       "genre": "Drama",
-      "titleCount": 52072,
-      "totalVotes": 268714497.0
+      "titleCount": 52095,
+      "totalVotes": 268926036.0
     },
     {
       "decade": 2010,
       "genre": "Action",
-      "titleCount": 12050,
-      "totalVotes": 182989230.0
+      "titleCount": 12052,
+      "totalVotes": 183107480.0
     },
     {
       "decade": 2010,
       "genre": "Comedy",
-      "titleCount": 35808,
-      "totalVotes": 149719007.0
+      "titleCount": 35817,
+      "totalVotes": 149810717.0
     },
     {
       "decade": 2010,
       "genre": "Adventure",
-      "titleCount": 7691,
-      "totalVotes": 144218359.0
+      "titleCount": 7694,
+      "totalVotes": 144318365.0
     },
     {
       "decade": 2010,
       "genre": "Crime",
-      "titleCount": 9846,
-      "totalVotes": 98288034.0
+      "titleCount": 9855,
+      "totalVotes": 98346259.0
     },
     {
       "decade": 2010,
       "genre": "Thriller",
-      "titleCount": 10982,
-      "totalVotes": 88036054.0
+      "titleCount": 10984,
+      "totalVotes": 88087818.0
     },
     {
       "decade": 2010,
       "genre": "Sci-Fi",
-      "titleCount": 3615,
-      "totalVotes": 74733659.0
+      "titleCount": 3616,
+      "totalVotes": 74789419.0
     },
     {
       "decade": 2010,
       "genre": "Mystery",
-      "titleCount": 5956,
-      "totalVotes": 60385426.0
+      "titleCount": 5959,
+      "totalVotes": 60377978.0
     },
     {
       "decade": 2010,
       "genre": "Horror",
-      "titleCount": 10729,
-      "totalVotes": 51124650.0
+      "titleCount": 10737,
+      "totalVotes": 51158383.0
     },
     {
       "decade": 2010,
       "genre": "Romance",
-      "titleCount": 12013,
-      "totalVotes": 49594029.0
+      "titleCount": 12016,
+      "totalVotes": 49623464.0
     },
     {
       "decade": 2010,
       "genre": "Fantasy",
-      "titleCount": 4543,
-      "totalVotes": 47761530.0
+      "titleCount": 4546,
+      "totalVotes": 47787609.0
     },
     {
       "decade": 2010,
       "genre": "Animation",
-      "titleCount": 6573,
-      "totalVotes": 37726560.0
+      "titleCount": 6575,
+      "totalVotes": 37762053.0
     },
     {
       "decade": 2020,
       "genre": "Drama",
-      "titleCount": 43336,
-      "totalVotes": 124657265.0
+      "titleCount": 43463,
+      "totalVotes": 125161334.0
     },
     {
       "decade": 2020,
       "genre": "Action",
-      "titleCount": 9570,
-      "totalVotes": 83623310.0
+      "titleCount": 9597,
+      "totalVotes": 83847736.0
     },
     {
       "decade": 2020,
       "genre": "Comedy",
-      "titleCount": 23218,
-      "totalVotes": 66879965.0
+      "titleCount": 23285,
+      "totalVotes": 67294002.0
     },
     {
       "decade": 2020,
       "genre": "Adventure",
-      "titleCount": 5585,
-      "totalVotes": 61796273.0
+      "titleCount": 5600,
+      "totalVotes": 62015447.0
     },
     {
       "decade": 2020,
       "genre": "Crime",
-      "titleCount": 9042,
-      "totalVotes": 47100468.0
+      "titleCount": 9076,
+      "totalVotes": 47329354.0
     },
     {
       "decade": 2020,
       "genre": "Thriller",
-      "titleCount": 11122,
-      "totalVotes": 42168727.0
+      "titleCount": 11160,
+      "totalVotes": 42259031.0
     },
     {
       "decade": 2020,
       "genre": "Horror",
-      "titleCount": 9200,
-      "totalVotes": 31170015.0
+      "titleCount": 9237,
+      "totalVotes": 31247865.0
     },
     {
       "decade": 2020,
       "genre": "Mystery",
-      "titleCount": 5368,
-      "totalVotes": 29938555.0
+      "titleCount": 5383,
+      "totalVotes": 29907026.0
     },
     {
       "decade": 2020,
       "genre": "Fantasy",
-      "titleCount": 3864,
-      "totalVotes": 21056339.0
+      "titleCount": 3867,
+      "totalVotes": 21129640.0
     },
     {
       "decade": 2020,
       "genre": "Romance",
-      "titleCount": 10553,
-      "totalVotes": 19733587.0
+      "titleCount": 10584,
+      "totalVotes": 19805723.0
     },
     {
       "decade": 2020,
       "genre": "Sci-Fi",
-      "titleCount": 2814,
-      "totalVotes": 17692303.0
+      "titleCount": 2817,
+      "totalVotes": 17782089.0
     },
     {
       "decade": 2020,
       "genre": "Animation",
-      "titleCount": 5347,
-      "totalVotes": 16289414.0
+      "titleCount": 5363,
+      "totalVotes": 16344875.0
     }
   ]
 }

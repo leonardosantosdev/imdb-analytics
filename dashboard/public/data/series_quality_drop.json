@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-11-23T17:48:39+00:00",
-  "snapshotDate": "2026-11-23",
+  "generatedAt": "2026-11-30T18:52:22+00:00",
+  "snapshotDate": "2026-11-30",
   "rows": 50,
   "data": [
+    {
+      "seriesTconst": "tt0096636",
+      "seriesTitle": "Live with Kelly and Mark",
+      "season1Rating": 9.7,
+      "lastSeasonRating": 1.0,
+      "lastSeason": 33,
+      "qualityDrop": 8.7
+    },
     {
       "seriesTconst": "tt0108865",
       "seriesTitle": "Movie Magic",
@@ -20,14 +28,6 @@
       "qualityDrop": 6.12
     },
     {
-      "seriesTconst": "tt8560918",
-      "seriesTitle": "The Queen of Flow",
-      "season1Rating": 8.961,
-      "lastSeasonRating": 3.075,
-      "lastSeason": 3,
-      "qualityDrop": 5.886
-    },
-    {
       "seriesTconst": "tt0063908",
       "seriesTitle": "Hee Haw",
       "season1Rating": 6.864,
@@ -36,12 +36,20 @@
       "qualityDrop": 5.864
     },
     {
+      "seriesTconst": "tt8560918",
+      "seriesTitle": "The Queen of Flow",
+      "season1Rating": 8.985,
+      "lastSeasonRating": 3.158,
+      "lastSeason": 3,
+      "qualityDrop": 5.827
+    },
+    {
       "seriesTconst": "tt0122824",
       "seriesTitle": "Linda",
       "season1Rating": 7.333,
-      "lastSeasonRating": 1.5,
+      "lastSeasonRating": 1.6,
       "lastSeason": 4,
-      "qualityDrop": 5.833
+      "qualityDrop": 5.733
     },
     {
       "seriesTconst": "tt10467076",
@@ -76,19 +84,19 @@
       "qualityDrop": 5.4
     },
     {
-      "seriesTconst": "tt0121016",
-      "seriesTitle": "Die Rudi Carrell Show",
-      "season1Rating": 9.3,
-      "lastSeasonRating": 4.0,
-      "lastSeason": 2,
-      "qualityDrop": 5.3
-    },
-    {
       "seriesTconst": "tt0063890",
       "seriesTitle": "The David Frost Show",
       "season1Rating": 6.5,
       "lastSeasonRating": 1.2,
       "lastSeason": 4,
+      "qualityDrop": 5.3
+    },
+    {
+      "seriesTconst": "tt0121016",
+      "seriesTitle": "Die Rudi Carrell Show",
+      "season1Rating": 9.3,
+      "lastSeasonRating": 4.0,
+      "lastSeason": 2,
       "qualityDrop": 5.3
     },
     {
@@ -108,19 +116,19 @@
       "qualityDrop": 5.05
     },
     {
-      "seriesTconst": "tt5191128",
-      "seriesTitle": "The Break",
-      "season1Rating": 7.8,
-      "lastSeasonRating": 2.8,
-      "lastSeason": 3,
-      "qualityDrop": 5.0
-    },
-    {
       "seriesTconst": "tt0815086",
       "seriesTitle": "Walmart Soundcheck",
       "season1Rating": 9.2,
       "lastSeasonRating": 4.2,
       "lastSeason": 2,
+      "qualityDrop": 5.0
+    },
+    {
+      "seriesTconst": "tt5191128",
+      "seriesTitle": "The Break",
+      "season1Rating": 7.8,
+      "lastSeasonRating": 2.8,
+      "lastSeason": 3,
       "qualityDrop": 5.0
     },
     {
@@ -135,9 +143,9 @@
       "seriesTconst": "tt4508902",
       "seriesTitle": "One Punch Man",
       "season1Rating": 8.775,
-      "lastSeasonRating": 3.8,
+      "lastSeasonRating": 3.808,
       "lastSeason": 3,
-      "qualityDrop": 4.975
+      "qualityDrop": 4.967
     },
     {
       "seriesTconst": "tt0048892",
@@ -172,14 +180,6 @@
       "qualityDrop": 4.67
     },
     {
-      "seriesTconst": "tt0479336",
-      "seriesTitle": "Pinoy Big Brother",
-      "season1Rating": 5.6,
-      "lastSeasonRating": 1.0,
-      "lastSeason": 11,
-      "qualityDrop": 4.6
-    },
-    {
       "seriesTconst": "tt6209544",
       "seriesTitle": "365",
       "season1Rating": 7.1,
@@ -196,14 +196,6 @@
       "qualityDrop": 4.514
     },
     {
-      "seriesTconst": "tt34174211",
-      "seriesTitle": "Celebrity Substitute",
-      "season1Rating": 8.883,
-      "lastSeasonRating": 4.4,
-      "lastSeason": 3,
-      "qualityDrop": 4.483
-    },
-    {
       "seriesTconst": "tt0375289",
       "seriesTitle": "Crni Gruja",
       "season1Rating": 9.567,
@@ -212,19 +204,27 @@
       "qualityDrop": 4.417
     },
     {
-      "seriesTconst": "tt0306760",
-      "seriesTitle": "Edel & Starck",
-      "season1Rating": 7.6,
-      "lastSeasonRating": 3.2,
-      "lastSeason": 4,
-      "qualityDrop": 4.4
-    },
-    {
       "seriesTconst": "tt0046584",
       "seriesTitle": "Caesar's Hour",
       "season1Rating": 5.6,
       "lastSeasonRating": 1.2,
       "lastSeason": 3,
+      "qualityDrop": 4.4
+    },
+    {
+      "seriesTconst": "tt0479336",
+      "seriesTitle": "Pinoy Big Brother",
+      "season1Rating": 5.6,
+      "lastSeasonRating": 1.2,
+      "lastSeason": 12,
+      "qualityDrop": 4.4
+    },
+    {
+      "seriesTconst": "tt0306760",
+      "seriesTitle": "Edel & Starck",
+      "season1Rating": 7.6,
+      "lastSeasonRating": 3.2,
+      "lastSeason": 4,
       "qualityDrop": 4.4
     },
     {
@@ -294,26 +294,10 @@
     {
       "seriesTconst": "tt0856757",
       "seriesTitle": "Leaf Cast",
-      "season1Rating": 7.008,
-      "lastSeasonRating": 2.833,
+      "season1Rating": 7.108,
+      "lastSeasonRating": 3.0,
       "lastSeason": 5,
-      "qualityDrop": 4.175
-    },
-    {
-      "seriesTconst": "tt31323246",
-      "seriesTitle": "Hot Ones Versus",
-      "season1Rating": 6.74,
-      "lastSeasonRating": 2.6,
-      "lastSeason": 9,
-      "qualityDrop": 4.14
-    },
-    {
-      "seriesTconst": "tt1724588",
-      "seriesTitle": "Ebert Presents: At the Movies",
-      "season1Rating": 6.3,
-      "lastSeasonRating": 2.2,
-      "lastSeason": 2,
-      "qualityDrop": 4.1
+      "qualityDrop": 4.108
     },
     {
       "seriesTconst": "tt0344743",
@@ -321,6 +305,14 @@
       "season1Rating": 7.0,
       "lastSeasonRating": 2.9,
       "lastSeason": 7,
+      "qualityDrop": 4.1
+    },
+    {
+      "seriesTconst": "tt1724588",
+      "seriesTitle": "Ebert Presents: At the Movies",
+      "season1Rating": 6.3,
+      "lastSeasonRating": 2.2,
+      "lastSeason": 2,
       "qualityDrop": 4.1
     },
     {
@@ -364,6 +356,22 @@
       "qualityDrop": 4.0
     },
     {
+      "seriesTconst": "tt34174211",
+      "seriesTitle": "Celebrity Substitute",
+      "season1Rating": 8.883,
+      "lastSeasonRating": 4.9,
+      "lastSeason": 3,
+      "qualityDrop": 3.983
+    },
+    {
+      "seriesTconst": "tt31323246",
+      "seriesTitle": "Hot Ones Versus",
+      "season1Rating": 6.74,
+      "lastSeasonRating": 2.8,
+      "lastSeason": 9,
+      "qualityDrop": 3.94
+    },
+    {
       "seriesTconst": "tt1400819",
       "seriesTitle": "Horrible Histories",
       "season1Rating": 7.908,
@@ -394,14 +402,6 @@
       "lastSeasonRating": 4.2,
       "lastSeason": 2,
       "qualityDrop": 3.85
-    },
-    {
-      "seriesTconst": "tt1095213",
-      "seriesTitle": "TMZ on TV",
-      "season1Rating": 4.8,
-      "lastSeasonRating": 1.0,
-      "lastSeason": 10,
-      "qualityDrop": 3.8
     }
   ]
 }
