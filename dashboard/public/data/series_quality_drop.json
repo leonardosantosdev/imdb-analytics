@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T18:52:22+00:00",
-  "snapshotDate": "2026-11-30",
+  "generatedAt": "2026-12-07T18:55:45+00:00",
+  "snapshotDate": "2026-12-07",
   "rows": 50,
   "data": [
     {
@@ -38,10 +38,10 @@
     {
       "seriesTconst": "tt8560918",
       "seriesTitle": "The Queen of Flow",
-      "season1Rating": 8.985,
+      "season1Rating": 8.978,
       "lastSeasonRating": 3.158,
       "lastSeason": 3,
-      "qualityDrop": 5.827
+      "qualityDrop": 5.82
     },
     {
       "seriesTconst": "tt0122824",
@@ -84,19 +84,19 @@
       "qualityDrop": 5.4
     },
     {
-      "seriesTconst": "tt0063890",
-      "seriesTitle": "The David Frost Show",
-      "season1Rating": 6.5,
-      "lastSeasonRating": 1.2,
-      "lastSeason": 4,
-      "qualityDrop": 5.3
-    },
-    {
       "seriesTconst": "tt0121016",
       "seriesTitle": "Die Rudi Carrell Show",
       "season1Rating": 9.3,
       "lastSeasonRating": 4.0,
       "lastSeason": 2,
+      "qualityDrop": 5.3
+    },
+    {
+      "seriesTconst": "tt0063890",
+      "seriesTitle": "The David Frost Show",
+      "season1Rating": 6.5,
+      "lastSeasonRating": 1.2,
+      "lastSeason": 4,
       "qualityDrop": 5.3
     },
     {
@@ -164,6 +164,14 @@
       "qualityDrop": 4.817
     },
     {
+      "seriesTconst": "tt0081857",
+      "seriesTitle": "Entertainment Tonight",
+      "season1Rating": 8.3,
+      "lastSeasonRating": 3.5,
+      "lastSeason": 40,
+      "qualityDrop": 4.8
+    },
+    {
       "seriesTconst": "tt0360301",
       "seriesTitle": "Player$",
       "season1Rating": 7.2,
@@ -204,14 +212,6 @@
       "qualityDrop": 4.417
     },
     {
-      "seriesTconst": "tt0046584",
-      "seriesTitle": "Caesar's Hour",
-      "season1Rating": 5.6,
-      "lastSeasonRating": 1.2,
-      "lastSeason": 3,
-      "qualityDrop": 4.4
-    },
-    {
       "seriesTconst": "tt0479336",
       "seriesTitle": "Pinoy Big Brother",
       "season1Rating": 5.6,
@@ -233,6 +233,14 @@
       "season1Rating": 6.7,
       "lastSeasonRating": 2.3,
       "lastSeason": 2,
+      "qualityDrop": 4.4
+    },
+    {
+      "seriesTconst": "tt0046584",
+      "seriesTitle": "Caesar's Hour",
+      "season1Rating": 5.6,
+      "lastSeasonRating": 1.2,
+      "lastSeason": 3,
       "qualityDrop": 4.4
     },
     {
@@ -292,12 +300,28 @@
       "qualityDrop": 4.2
     },
     {
+      "seriesTconst": "tt17736900",
+      "seriesTitle": "Lock Upp",
+      "season1Rating": 8.286,
+      "lastSeasonRating": 4.15,
+      "lastSeason": 2,
+      "qualityDrop": 4.136
+    },
+    {
       "seriesTconst": "tt0856757",
       "seriesTitle": "Leaf Cast",
-      "season1Rating": 7.108,
+      "season1Rating": 7.103,
       "lastSeasonRating": 3.0,
       "lastSeason": 5,
-      "qualityDrop": 4.108
+      "qualityDrop": 4.103
+    },
+    {
+      "seriesTconst": "tt1756927",
+      "seriesTitle": "American Restoration",
+      "season1Rating": 7.25,
+      "lastSeasonRating": 3.15,
+      "lastSeason": 7,
+      "qualityDrop": 4.1
     },
     {
       "seriesTconst": "tt0344743",
@@ -316,28 +340,20 @@
       "qualityDrop": 4.1
     },
     {
-      "seriesTconst": "tt1756927",
-      "seriesTitle": "American Restoration",
-      "season1Rating": 7.25,
-      "lastSeasonRating": 3.15,
-      "lastSeason": 7,
-      "qualityDrop": 4.1
-    },
-    {
-      "seriesTconst": "tt17736900",
-      "seriesTitle": "Lock Upp",
-      "season1Rating": 8.286,
-      "lastSeasonRating": 4.2,
-      "lastSeason": 2,
-      "qualityDrop": 4.086
-    },
-    {
       "seriesTconst": "tt0315709",
       "seriesTitle": "Smogovci",
       "season1Rating": 8.46,
       "lastSeasonRating": 4.386,
       "lastSeason": 6,
       "qualityDrop": 4.074
+    },
+    {
+      "seriesTconst": "tt10827252",
+      "seriesTitle": "The Drew Barrymore Show",
+      "season1Rating": 6.05,
+      "lastSeasonRating": 2.0,
+      "lastSeason": 6,
+      "qualityDrop": 4.05
     },
     {
       "seriesTconst": "tt12872884",
@@ -354,22 +370,6 @@
       "lastSeasonRating": 1.5,
       "lastSeason": 2,
       "qualityDrop": 4.0
-    },
-    {
-      "seriesTconst": "tt34174211",
-      "seriesTitle": "Celebrity Substitute",
-      "season1Rating": 8.883,
-      "lastSeasonRating": 4.9,
-      "lastSeason": 3,
-      "qualityDrop": 3.983
-    },
-    {
-      "seriesTconst": "tt31323246",
-      "seriesTitle": "Hot Ones Versus",
-      "season1Rating": 6.74,
-      "lastSeasonRating": 2.8,
-      "lastSeason": 9,
-      "qualityDrop": 3.94
     },
     {
       "seriesTconst": "tt1400819",
@@ -391,9 +391,9 @@
       "seriesTconst": "tt5180504",
       "seriesTitle": "The Witcher",
       "season1Rating": 8.287,
-      "lastSeasonRating": 4.4,
+      "lastSeasonRating": 4.388,
       "lastSeason": 4,
-      "qualityDrop": 3.887
+      "qualityDrop": 3.899
     },
     {
       "seriesTconst": "tt0112097",
