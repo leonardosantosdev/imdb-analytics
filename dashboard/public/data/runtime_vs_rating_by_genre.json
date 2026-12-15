@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T18:55:45+00:00",
-  "snapshotDate": "2026-12-07",
+  "generatedAt": "2026-12-15T01:10:17+00:00",
+  "snapshotDate": "2026-12-15",
   "rows": 12,
   "data": [
     {
       "genre": "Animation",
-      "titleCount": 14768,
+      "titleCount": 14782,
       "avgRuntimeMinutes": 50.0,
       "medianRuntimeMinutes": 30.0,
       "avgRating": 6.63,
@@ -13,15 +13,15 @@
     },
     {
       "genre": "Drama",
-      "titleCount": 172509,
-      "avgRuntimeMinutes": 116.0,
+      "titleCount": 172788,
+      "avgRuntimeMinutes": 115.9,
       "medianRuntimeMinutes": 92.0,
       "avgRating": 6.29,
       "medianRating": 6.4
     },
     {
       "genre": "Romance",
-      "titleCount": 41777,
+      "titleCount": 41832,
       "avgRuntimeMinutes": 94.4,
       "medianRuntimeMinutes": 94.0,
       "avgRating": 6.19,
@@ -29,7 +29,7 @@
     },
     {
       "genre": "Crime",
-      "titleCount": 35750,
+      "titleCount": 35809,
       "avgRuntimeMinutes": 92.1,
       "medianRuntimeMinutes": 90.0,
       "avgRating": 6.15,
@@ -37,7 +37,7 @@
     },
     {
       "genre": "Adventure",
-      "titleCount": 26285,
+      "titleCount": 26321,
       "avgRuntimeMinutes": 82.5,
       "medianRuntimeMinutes": 86.0,
       "avgRating": 6.13,
@@ -45,15 +45,15 @@
     },
     {
       "genre": "Comedy",
-      "titleCount": 100156,
-      "avgRuntimeMinutes": 120.5,
+      "titleCount": 100279,
+      "avgRuntimeMinutes": 120.4,
       "medianRuntimeMinutes": 90.0,
       "avgRating": 6.07,
       "medianRating": 6.2
     },
     {
       "genre": "Fantasy",
-      "titleCount": 12772,
+      "titleCount": 12791,
       "avgRuntimeMinutes": 84.9,
       "medianRuntimeMinutes": 89.0,
       "avgRating": 6.03,
@@ -61,23 +61,23 @@
     },
     {
       "genre": "Mystery",
-      "titleCount": 16853,
-      "avgRuntimeMinutes": 89.5,
+      "titleCount": 16882,
+      "avgRuntimeMinutes": 89.6,
       "medianRuntimeMinutes": 90.0,
       "avgRating": 6.01,
       "medianRating": 6.1
     },
     {
       "genre": "Action",
-      "titleCount": 38925,
-      "avgRuntimeMinutes": 94.3,
+      "titleCount": 38967,
+      "avgRuntimeMinutes": 94.2,
       "medianRuntimeMinutes": 92.0,
       "avgRating": 5.9,
       "medianRating": 6.0
     },
     {
       "genre": "Thriller",
-      "titleCount": 30934,
+      "titleCount": 30966,
       "avgRuntimeMinutes": 95.4,
       "medianRuntimeMinutes": 93.0,
       "avgRating": 5.64,
@@ -85,7 +85,7 @@
     },
     {
       "genre": "Sci-Fi",
-      "titleCount": 9432,
+      "titleCount": 9441,
       "avgRuntimeMinutes": 83.9,
       "medianRuntimeMinutes": 88.0,
       "avgRating": 5.52,
@@ -93,10 +93,10 @@
     },
     {
       "genre": "Horror",
-      "titleCount": 27033,
+      "titleCount": 27070,
       "avgRuntimeMinutes": 87.7,
       "medianRuntimeMinutes": 88.0,
-      "avgRating": 5.01,
+      "avgRating": 5.0,
       "medianRating": 5.0
     }
   ]

@@ -1,168 +1,168 @@
 {
-  "generatedAt": "2026-12-07T18:55:45+00:00",
-  "snapshotDate": "2026-12-07",
+  "generatedAt": "2026-12-15T01:10:17+00:00",
+  "snapshotDate": "2026-12-15",
   "rows": 27,
   "data": [
     {
       "genre": "War",
-      "titleCount": 8125,
-      "totalVotes": 31108221.0,
-      "weightedRating": 7.656
+      "titleCount": 8140,
+      "totalVotes": 32081758.0,
+      "weightedRating": 7.655
     },
     {
       "genre": "Western",
-      "titleCount": 5484,
-      "totalVotes": 14143343.0,
+      "titleCount": 5500,
+      "totalVotes": 14152460.0,
       "weightedRating": 7.569
     },
     {
       "genre": "Animation",
-      "titleCount": 19942,
-      "totalVotes": 108336285.0,
+      "titleCount": 19963,
+      "totalVotes": 108468586.0,
       "weightedRating": 7.512
     },
     {
       "genre": "Biography",
-      "titleCount": 13643,
-      "totalVotes": 90592459.0,
+      "titleCount": 13662,
+      "totalVotes": 90693975.0,
       "weightedRating": 7.499
     },
     {
       "genre": "History",
-      "titleCount": 15043,
-      "totalVotes": 45309264.0,
-      "weightedRating": 7.489
+      "titleCount": 15068,
+      "totalVotes": 45346546.0,
+      "weightedRating": 7.488
     },
     {
       "genre": "Film-Noir",
       "titleCount": 881,
-      "totalVotes": 4251794.0,
+      "totalVotes": 4255534.0,
       "weightedRating": 7.471
     },
     {
       "genre": "Documentary",
-      "titleCount": 76819,
-      "totalVotes": 26369789.0,
+      "titleCount": 76924,
+      "totalVotes": 26427168.0,
       "weightedRating": 7.397
     },
     {
       "genre": "Drama",
-      "titleCount": 200991,
-      "totalVotes": 799758618.0,
+      "titleCount": 201416,
+      "totalVotes": 800636447.0,
       "weightedRating": 7.357
     },
     {
       "genre": "Short",
-      "titleCount": 1691,
-      "totalVotes": 507789.0,
+      "titleCount": 1692,
+      "totalVotes": 508539.0,
       "weightedRating": 7.319
     },
     {
       "genre": "Crime",
-      "titleCount": 40986,
-      "totalVotes": 315824991.0,
-      "weightedRating": 7.317
+      "titleCount": 41069,
+      "totalVotes": 316235339.0,
+      "weightedRating": 7.316
     },
     {
       "genre": "News",
-      "titleCount": 3087,
-      "totalVotes": 844610.0,
-      "weightedRating": 7.221
+      "titleCount": 3094,
+      "totalVotes": 846029.0,
+      "weightedRating": 7.222
     },
     {
       "genre": "Sport",
-      "titleCount": 7805,
-      "totalVotes": 24909638.0,
+      "titleCount": 7817,
+      "totalVotes": 24935364.0,
       "weightedRating": 7.15
     },
     {
       "genre": "Adventure",
-      "titleCount": 30326,
-      "totalVotes": 387797796.0,
+      "titleCount": 30371,
+      "totalVotes": 388225832.0,
       "weightedRating": 7.15
     },
     {
       "genre": "Music",
-      "titleCount": 13488,
-      "totalVotes": 29321412.0,
-      "weightedRating": 7.11
+      "titleCount": 13521,
+      "totalVotes": 29352457.0,
+      "weightedRating": 7.111
     },
     {
       "genre": "Mystery",
-      "titleCount": 19235,
-      "totalVotes": 172473757.0,
+      "titleCount": 19270,
+      "totalVotes": 172713695.0,
       "weightedRating": 7.089
     },
     {
       "genre": "Fantasy",
-      "titleCount": 15342,
-      "totalVotes": 145640155.0,
+      "titleCount": 15365,
+      "totalVotes": 145795576.0,
       "weightedRating": 7.08
     },
     {
       "genre": "Sci-Fi",
-      "titleCount": 10920,
-      "totalVotes": 173139930.0,
+      "titleCount": 10929,
+      "totalVotes": 173344452.0,
       "weightedRating": 7.061
     },
     {
       "genre": "Thriller",
-      "titleCount": 34422,
-      "totalVotes": 249375585.0,
+      "titleCount": 34446,
+      "totalVotes": 249591768.0,
       "weightedRating": 6.983
     },
     {
       "genre": "Musical",
-      "titleCount": 7948,
-      "totalVotes": 13346596.0,
+      "titleCount": 7967,
+      "totalVotes": 13358381.0,
       "weightedRating": 6.976
     },
     {
       "genre": "Talk-Show",
-      "titleCount": 6021,
-      "totalVotes": 1471418.0,
+      "titleCount": 6041,
+      "totalVotes": 1472381.0,
       "weightedRating": 6.956
     },
     {
       "genre": "Romance",
-      "titleCount": 49662,
-      "totalVotes": 178708556.0,
+      "titleCount": 49749,
+      "totalVotes": 178898609.0,
       "weightedRating": 6.949
     },
     {
       "genre": "Action",
-      "titleCount": 45335,
-      "totalVotes": 452589156.0,
-      "weightedRating": 6.933
+      "titleCount": 45370,
+      "totalVotes": 453617742.0,
+      "weightedRating": 6.932
     },
     {
       "genre": "Family",
-      "titleCount": 22826,
-      "totalVotes": 65482635.0,
+      "titleCount": 22845,
+      "totalVotes": 65555150.0,
       "weightedRating": 6.923
     },
     {
       "genre": "Comedy",
-      "titleCount": 121123,
-      "totalVotes": 461213851.0,
+      "titleCount": 121309,
+      "totalVotes": 461792715.0,
       "weightedRating": 6.91
     },
     {
       "genre": "Game-Show",
-      "titleCount": 4752,
-      "totalVotes": 1626174.0,
-      "weightedRating": 6.882
+      "titleCount": 4764,
+      "totalVotes": 1627866.0,
+      "weightedRating": 6.881
     },
     {
       "genre": "Reality-TV",
-      "titleCount": 12949,
-      "totalVotes": 3511665.0,
-      "weightedRating": 6.664
+      "titleCount": 12965,
+      "totalVotes": 3519061.0,
+      "weightedRating": 6.666
     },
     {
       "genre": "Horror",
-      "titleCount": 30267,
-      "totalVotes": 154343759.0,
+      "titleCount": 30306,
+      "totalVotes": 154565740.0,
       "weightedRating": 6.469
     }
   ]

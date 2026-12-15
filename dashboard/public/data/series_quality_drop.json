@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T18:55:45+00:00",
-  "snapshotDate": "2026-12-07",
+  "generatedAt": "2026-12-15T01:10:17+00:00",
+  "snapshotDate": "2026-12-15",
   "rows": 50,
   "data": [
     {
@@ -30,18 +30,18 @@
     {
       "seriesTconst": "tt0063908",
       "seriesTitle": "Hee Haw",
-      "season1Rating": 6.864,
+      "season1Rating": 6.836,
       "lastSeasonRating": 1.0,
       "lastSeason": 12,
-      "qualityDrop": 5.864
+      "qualityDrop": 5.836
     },
     {
       "seriesTconst": "tt8560918",
       "seriesTitle": "The Queen of Flow",
-      "season1Rating": 8.978,
+      "season1Rating": 8.97,
       "lastSeasonRating": 3.158,
       "lastSeason": 3,
-      "qualityDrop": 5.82
+      "qualityDrop": 5.812
     },
     {
       "seriesTconst": "tt0122824",
@@ -84,19 +84,19 @@
       "qualityDrop": 5.4
     },
     {
-      "seriesTconst": "tt0121016",
-      "seriesTitle": "Die Rudi Carrell Show",
-      "season1Rating": 9.3,
-      "lastSeasonRating": 4.0,
-      "lastSeason": 2,
-      "qualityDrop": 5.3
-    },
-    {
       "seriesTconst": "tt0063890",
       "seriesTitle": "The David Frost Show",
       "season1Rating": 6.5,
       "lastSeasonRating": 1.2,
       "lastSeason": 4,
+      "qualityDrop": 5.3
+    },
+    {
+      "seriesTconst": "tt0121016",
+      "seriesTitle": "Die Rudi Carrell Show",
+      "season1Rating": 9.3,
+      "lastSeasonRating": 4.0,
+      "lastSeason": 2,
       "qualityDrop": 5.3
     },
     {
@@ -116,19 +116,19 @@
       "qualityDrop": 5.05
     },
     {
-      "seriesTconst": "tt0815086",
-      "seriesTitle": "Walmart Soundcheck",
-      "season1Rating": 9.2,
-      "lastSeasonRating": 4.2,
-      "lastSeason": 2,
-      "qualityDrop": 5.0
-    },
-    {
       "seriesTconst": "tt5191128",
       "seriesTitle": "The Break",
       "season1Rating": 7.8,
       "lastSeasonRating": 2.8,
       "lastSeason": 3,
+      "qualityDrop": 5.0
+    },
+    {
+      "seriesTconst": "tt0815086",
+      "seriesTitle": "Walmart Soundcheck",
+      "season1Rating": 9.2,
+      "lastSeasonRating": 4.2,
+      "lastSeason": 2,
       "qualityDrop": 5.0
     },
     {
@@ -143,9 +143,9 @@
       "seriesTconst": "tt4508902",
       "seriesTitle": "One Punch Man",
       "season1Rating": 8.775,
-      "lastSeasonRating": 3.808,
+      "lastSeasonRating": 3.8,
       "lastSeason": 3,
-      "qualityDrop": 4.967
+      "qualityDrop": 4.975
     },
     {
       "seriesTconst": "tt0048892",
@@ -212,22 +212,6 @@
       "qualityDrop": 4.417
     },
     {
-      "seriesTconst": "tt0479336",
-      "seriesTitle": "Pinoy Big Brother",
-      "season1Rating": 5.6,
-      "lastSeasonRating": 1.2,
-      "lastSeason": 12,
-      "qualityDrop": 4.4
-    },
-    {
-      "seriesTconst": "tt0306760",
-      "seriesTitle": "Edel & Starck",
-      "season1Rating": 7.6,
-      "lastSeasonRating": 3.2,
-      "lastSeason": 4,
-      "qualityDrop": 4.4
-    },
-    {
       "seriesTconst": "tt0101117",
       "seriesTitle": "The Hidden Room",
       "season1Rating": 6.7,
@@ -236,11 +220,27 @@
       "qualityDrop": 4.4
     },
     {
+      "seriesTconst": "tt0479336",
+      "seriesTitle": "Pinoy Big Brother",
+      "season1Rating": 5.6,
+      "lastSeasonRating": 1.2,
+      "lastSeason": 12,
+      "qualityDrop": 4.4
+    },
+    {
       "seriesTconst": "tt0046584",
       "seriesTitle": "Caesar's Hour",
       "season1Rating": 5.6,
       "lastSeasonRating": 1.2,
       "lastSeason": 3,
+      "qualityDrop": 4.4
+    },
+    {
+      "seriesTconst": "tt0306760",
+      "seriesTitle": "Edel & Starck",
+      "season1Rating": 7.6,
+      "lastSeasonRating": 3.2,
+      "lastSeason": 4,
       "qualityDrop": 4.4
     },
     {
@@ -254,10 +254,10 @@
     {
       "seriesTconst": "tt0329829",
       "seriesTitle": "Fireman Sam",
-      "season1Rating": 8.362,
+      "season1Rating": 8.363,
       "lastSeasonRating": 3.977,
       "lastSeason": 16,
-      "qualityDrop": 4.385
+      "qualityDrop": 4.386
     },
     {
       "seriesTconst": "tt1141678",
@@ -292,20 +292,20 @@
       "qualityDrop": 4.235
     },
     {
+      "seriesTconst": "tt0831833",
+      "seriesTitle": "The Ranch",
+      "season1Rating": 8.308,
+      "lastSeasonRating": 4.1,
+      "lastSeason": 11,
+      "qualityDrop": 4.208
+    },
+    {
       "seriesTconst": "tt0166937",
       "seriesTitle": "The Wubbulous World of Dr. Seuss",
       "season1Rating": 6.6,
       "lastSeasonRating": 2.4,
       "lastSeason": 2,
       "qualityDrop": 4.2
-    },
-    {
-      "seriesTconst": "tt17736900",
-      "seriesTitle": "Lock Upp",
-      "season1Rating": 8.286,
-      "lastSeasonRating": 4.15,
-      "lastSeason": 2,
-      "qualityDrop": 4.136
     },
     {
       "seriesTconst": "tt0856757",
@@ -316,11 +316,11 @@
       "qualityDrop": 4.103
     },
     {
-      "seriesTconst": "tt1756927",
-      "seriesTitle": "American Restoration",
-      "season1Rating": 7.25,
-      "lastSeasonRating": 3.15,
-      "lastSeason": 7,
+      "seriesTconst": "tt1724588",
+      "seriesTitle": "Ebert Presents: At the Movies",
+      "season1Rating": 6.3,
+      "lastSeasonRating": 2.2,
+      "lastSeason": 2,
       "qualityDrop": 4.1
     },
     {
@@ -332,12 +332,20 @@
       "qualityDrop": 4.1
     },
     {
-      "seriesTconst": "tt1724588",
-      "seriesTitle": "Ebert Presents: At the Movies",
-      "season1Rating": 6.3,
-      "lastSeasonRating": 2.2,
-      "lastSeason": 2,
+      "seriesTconst": "tt1756927",
+      "seriesTitle": "American Restoration",
+      "season1Rating": 7.25,
+      "lastSeasonRating": 3.15,
+      "lastSeason": 7,
       "qualityDrop": 4.1
+    },
+    {
+      "seriesTconst": "tt17736900",
+      "seriesTitle": "Lock Upp",
+      "season1Rating": 8.286,
+      "lastSeasonRating": 4.2,
+      "lastSeason": 2,
+      "qualityDrop": 4.086
     },
     {
       "seriesTconst": "tt0315709",
@@ -394,14 +402,6 @@
       "lastSeasonRating": 4.388,
       "lastSeason": 4,
       "qualityDrop": 3.899
-    },
-    {
-      "seriesTconst": "tt0112097",
-      "seriesTitle": "Night Stand",
-      "season1Rating": 8.05,
-      "lastSeasonRating": 4.2,
-      "lastSeason": 2,
-      "qualityDrop": 3.85
     }
   ]
 }
